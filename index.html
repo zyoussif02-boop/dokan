@@ -281,6 +281,12 @@
             transition: 0.2s;
         }
 
+        .category-filter.sub { margin-top: -12px; margin-bottom: 20px; }
+        .category-filter.sub:empty { display: none; }
+        .category-filter.sub .cat-btn { font-size: 12.5px; padding: 6px 14px; background: transparent; }
+        .cat-btn .cat-count { opacity: .65; font-weight: 400; font-size: 11.5px; margin-inline-start: 4px; }
+        .category-filter { scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+        .category-filter::-webkit-scrollbar { display: none; }
         .cat-btn.active, .cat-btn:hover {
             background: var(--primary-color);
             color: #000;
@@ -961,8 +967,9 @@
 
         <!-- Category Filters -->
         <div class="category-filter" id="categoryFilter">
-            <button class="cat-btn active" onclick="setCategory('الكل', this)">الكل</button>
+            <button class="cat-btn active" onclick="setGroupIdx(-1)">الكل</button>
         </div>
+        <div class="category-filter sub" id="subCategoryFilter"></div>
 
         <!-- Products Grid -->
         <div class="products-grid" id="productsGrid">
@@ -1213,7 +1220,29 @@
         let currentModalQty = 1;
         let selectedSize = '';
         let logoClickCount = 0;
-        let currentCategory = 'الكل';
+        let currentCategory = 'الكل';   // القسم الفرعي (Category من الكتالوج)
+        let currentGroup = 'الكل';      // المجموعة الرئيسية
+        let groupNames = [], subNames = [];
+        // تجميع أقسام الكتالوج (362 قسم بالإنجليزي) في مجموعات عربية. الترتيب مهم: أول تطابق يكسب.
+        const CATEGORY_GROUPS = [
+            ['ساعات', /watch|clock/i],
+            ['إضاءة', /light|lamp|chandelier|bulb/i],
+            ['سيارات وأدوات', /\bcar\b|car care|auto|tool|drill|vehicle|motor|repair|hardware|plumb|\block|adhesive|sealer|access control/i],
+            ['عطور', /fragrance|perfume|mist|oud|oudh|attar|bakhoor|incense|cologne|deodorant|spray/i],
+            ['أطفال وألعاب', /kid|baby|boys|girls|toy|infant|toddler|newborn|breast|game|puzzle|doll/i],
+            ['رياضة وخروجات', /exercise|fitness|sport|camping|hiking|swim|diving|bike|cycling|fishing|yoga|gym|outdoor|boat/i],
+            ['جمال وعناية', /hair|scalp|skin|serum|moistur|cleanser|sunscreen|lotion|shampoo|body|makeup|lip|eye|nail|beauty|face|mask|cream|soap|wash|toothpaste|oral|shav|razor|toner|wax|cosmetic|brush|bath|conditioner|wig|extension|essence|scrub|peel|styling|blusher|bronzer|concealer|foundation|powder|hygiene|lens|massage/i],
+            ['أزياء وإكسسوارات', /shoe|dress|shirt|wear|bag|wallet|belt|hat|cloth|pant|jacket|lingerie|nightwear|underwear|sock|scarf|jewel|glass|sunglass|eyewear|sandal|boot|sneaker|abaya|hijab|coat|sweater|\btop|skirt|suit|accessor|ring|necklace|bracelet|earring|\bcap\b|glove|\btie|robe|pajama|hood|corset|legging|fashion|fur\b/i],
+            ['إلكترونيات وأجهزة', /electronic|phone|appliance|cable|charger|speaker|camera|headphone|headset|earphone|computer|laptop|gaming|fan\b|heater|blender|coffee|kettle|mixer|oven|fryer|vacuum|iron\b|cooler|\btv\b|television|projector|screen|smart|battery|power|printer|keyboard|mouse|usb|router|trimmer|dryer|straightener|radio|humidifier|refriger|freezer|toaster|juicer|griddle|scale|monitor|controller/i],
+            ['المنزل والمطبخ', /kitchen|mug|tableware|dinner|food|duvet|bed|furniture|home|storage|cook|towel|curtain|carpet|flask|cup|plate|dish|pot\b|pan\b|knife|cutlery|sofa|chair|table|mattress|pillow|blanket|organi|clean|laundry|garden|vase|frame|candle|rug|tray|rack|holder|hook|bakeware|mop|living|dining|strainer|casserole|chopper|coaster/i],
+            ['هدايا وديكور', /decor|trophy|trophies|keychain|3d|figure|artifact|flower|wall art|couple|gift|statue/i],
+            ['مكتبية', /office|stationery|\bpen\b|notebook|paper|school|craft/i],
+            ['صحة', /health|vitamin|supplement|medical|pharma|herb|nutrition|protein/i]
+        ];
+        function groupOf(cat) {
+            for (const [g, re] of CATEGORY_GROUPS) if (re.test(cat)) return g;
+            return 'أخرى';
+        }
 
 
         function allProducts() { return productsList.concat(catalogList); }
@@ -1279,6 +1308,7 @@
                         id: -r,
                         name,
                         category: cleanText(f[iCat]) || 'أخرى',
+                        group: groupOf(cleanText(f[iCat]) || ''),
                         price: sellPrice(base),
                         oldPrice: null,
                         stock: 99,
@@ -1484,24 +1514,53 @@
             }
         }
 
+        function prodGroup(p) { return p.group || p.category; }
+
         function updateCategoriesFilter() {
             const filterContainer = document.getElementById('categoryFilter');
-            const categories = ['الكل', ...new Set(allProducts().map(p => p.category))];
-            
-            filterContainer.innerHTML = '';
-            categories.forEach(cat => {
-                filterContainer.innerHTML += `
-                    <button class="cat-btn ${cat === currentCategory ? 'active' : ''}" onclick="setCategory('${cat}', this)">${cat}</button>
-                `;
+            const sub = document.getElementById('subCategoryFilter');
+            const all = allProducts();
+            const gc = {};
+            all.forEach(p => { const g = prodGroup(p); gc[g] = (gc[g] || 0) + 1; });
+            groupNames = Object.keys(gc).sort((x, y) => (x === 'أخرى') - (y === 'أخرى') || gc[y] - gc[x]);
+            let html = `<button class="cat-btn ${currentGroup === 'الكل' ? 'active' : ''}" onclick="setGroupIdx(-1)">الكل<span class="cat-count">${all.length}</span></button>`;
+            groupNames.forEach((g, i) => {
+                html += `<button class="cat-btn ${g === currentGroup ? 'active' : ''}" onclick="setGroupIdx(${i})">${g}<span class="cat-count">${gc[g]}</span></button>`;
             });
+            filterContainer.innerHTML = html;
+            // الأقسام الفرعية للمجموعة المختارة
+            subNames = [];
+            if (currentGroup !== 'الكل') {
+                const sc = {};
+                all.filter(p => prodGroup(p) === currentGroup).forEach(p => { sc[p.category] = (sc[p.category] || 0) + 1; });
+                subNames = Object.keys(sc).sort((x, y) => sc[y] - sc[x]);
+                if (subNames.length > 1) {
+                    let sh = `<button class="cat-btn ${currentCategory === 'الكل' ? 'active' : ''}" onclick="setSubIdx(-1)">كل ${currentGroup}</button>`;
+                    subNames.slice(0, 60).forEach((c, i) => {
+                        sh += `<button class="cat-btn ${c === currentCategory ? 'active' : ''}" onclick="setSubIdx(${i})">${c}<span class="cat-count">${sc[c]}</span></button>`;
+                    });
+                    sub.innerHTML = sh;
+                } else { sub.innerHTML = ''; }
+            } else { sub.innerHTML = ''; }
         }
 
-        function setCategory(cat, btn) {
-            currentCategory = cat;
-            document.querySelectorAll('.cat-btn').forEach(b => b.classList.remove('active'));
-            if(btn) btn.classList.add('active');
+        function setGroupIdx(i) {
+            currentGroup = i < 0 ? 'الكل' : groupNames[i];
+            currentCategory = 'الكل';
+            updateCategoriesFilter();
+            filterAndSortProducts();
+            const act = document.querySelector('#categoryFilter .cat-btn.active');
+            if (act && act.scrollIntoView) act.scrollIntoView({ block: 'nearest', inline: 'center' });
+        }
+
+        function setSubIdx(i) {
+            currentCategory = i < 0 ? 'الكل' : subNames[i];
+            updateCategoriesFilter();
             filterAndSortProducts();
         }
+
+        // قديم: نسيناه عشان أي استدعاء قديم ما يكسرش
+        function setCategory(cat) { currentGroup = 'الكل'; currentCategory = cat; updateCategoriesFilter(); filterAndSortProducts(); }
 
         function filterAndSortProducts() {
             const searchInput = document.getElementById('searchInput');
@@ -1511,7 +1570,7 @@
             const sortVal = sortSelect ? sortSelect.value : 'default';
 
             let result = allProducts().filter(p => {
-                const matchesCat = (currentCategory === 'الكل' || p.category === currentCategory);
+                const matchesCat = (currentGroup === 'الكل' || prodGroup(p) === currentGroup) && (currentCategory === 'الكل' || p.category === currentCategory);
                 const matchesSearch = p.name.toLowerCase().includes(searchVal) || p.desc.toLowerCase().includes(searchVal);
                 return matchesCat && matchesSearch;
             });
@@ -1851,10 +1910,10 @@
     
         // ===== زر الرجوع (History API): كل نافذة مفتوحة (منتج / سلة / إتمام الشراء) تاخد خطوة في السجل =====
         (function () {
-            const LAYER_IDS = ['productModal', 'cartModal', 'checkoutModal'];
+            const LAYER_IDS = ['catView', 'productModal', 'cartModal', 'checkoutModal'];
             let stack = [];      // النوافذ المفتوحة بترتيب الفتح
             let depth = 0;       // عدد الحالات اللي ضفناها في السجل
-            const isOpen = id => { const el = document.getElementById(id); return !!el && el.style.display === 'flex'; };
+            const isOpen = id => { if (id === 'catView') return currentGroup !== 'الكل'; const el = document.getElementById(id); return !!el && el.style.display === 'flex'; };
             try { history.replaceState({ dokan: 0 }, ''); } catch (e) {}
             function syncHist() {
                 stack = stack.filter(isOpen);
@@ -1868,10 +1927,10 @@
                 stack = stack.filter(isOpen);
                 while (stack.length > d) {
                     const top = stack.pop();
-                    document.getElementById(top).style.display = 'none';
+                    if (top === 'catView') { setGroupIdx(-1); } else { document.getElementById(top).style.display = 'none'; }
                 }
             });
-            ['openProductModal', 'closeProductModal', 'toggleCart', 'openCheckoutModal', 'closeCheckoutModal'].forEach(function (name) {
+            ['openProductModal', 'closeProductModal', 'toggleCart', 'openCheckoutModal', 'closeCheckoutModal', 'setGroupIdx', 'setCategory'].forEach(function (name) {
                 const orig = window[name];
                 if (typeof orig !== 'function') return;
                 window[name] = function () {
