@@ -285,6 +285,8 @@
         .category-filter.sub:empty { display: none; }
         .category-filter.sub .cat-btn.active { background: var(--primary-color); color: #000; border-color: var(--primary-color); }
         .category-filter.sub .cat-btn { font-size: 12.5px; padding: 6px 14px; background: transparent; }
+        .free-ship-tag { position: absolute; bottom: 8px; right: 8px; z-index: 2; background: #16a34a; color: #fff; font-size: 11px; font-weight: 800; padding: 3px 9px; border-radius: 12px; }
+        .free-ship-pill { display: inline-block; background: #16a34a; color: #fff; font-size: 12px; font-weight: 800; padding: 3px 10px; border-radius: 12px; margin-inline-start: 8px; }
         .cat-btn.trend { border-color: #ff6a00; color: #ff8a3d; font-weight: 700; }
         .cat-btn.trend.active, .cat-btn.trend:hover { background: linear-gradient(135deg,#ff6a00,#ffb000); color: #000; border-color: #ff6a00; }
         .cat-btn .cat-count { opacity: .65; font-weight: 400; font-size: 11.5px; margin-inline-start: 4px; }
@@ -1222,6 +1224,8 @@
             const tier = MARKUP_TIERS.find(t => base < t.upTo);
             return Math.max(ROUND_TO, Math.round(base * (1 + tier.pct / 100) / ROUND_TO) * ROUND_TO);
         }
+        const TREND_EXTRA = 80;            // زيادة على أسعار التريندي (بتغطي الشحن المجاني)
+        const FREE_SHIP_OVER = 1000;       // شحن مجاني لو إجمالي المنتجات أكتر من كده
         let cart = [];
         let currentModalProduct = null;
         let currentModalQty = 1;
@@ -1695,7 +1699,7 @@
                         name,
                         category: cleanText(f[iCat]) || 'أخرى',
                         group: groupOf(cleanText(f[iCat]) || ''),
-                        price: sellPrice(base),
+                        price: sellPrice(base) + (trendSet.has(f[iId]) ? TREND_EXTRA : 0),
                         oldPrice: null,
                         stock: 99,
                         badge: '',
@@ -1717,7 +1721,16 @@
             fillGovSelect();
         }
 
+        function cartSubtotal() { return cart.reduce((a, i) => a + i.price * i.qty, 0); }
+        // سبب الشحن المجاني: '' (مفيش) / 'trend' (فيه منتج تريندي) / 'over' (فوق 1000)
+        function freeShipReason() {
+            if (!cart.length) return '';
+            if (cart.some(i => i._trend)) return 'trend';
+            if (cartSubtotal() > FREE_SHIP_OVER) return 'over';
+            return '';
+        }
         function govShip() {
+            if (freeShipReason()) return 0;
             const g = shippingList.find(x => x.en === selectedGov);
             return g ? g.pay : 0;
         }
@@ -2023,10 +2036,11 @@
                     badgeHTML = `<div class="discount-badge">خصم ${discount}%</div>`;
                 }
 
+                const freeTag = p._trend ? `<div class="free-ship-tag">🚚 شحن مجاني</div>` : '';
                 html += `
                     <div class="product-card" onclick="openProductModal(${p.id})">
                         <div class="product-img-wrapper">
-                            ${badgeHTML}
+                            ${badgeHTML}${freeTag}
                             <div class="stock-badge ${isOutOfStock ? 'out' : ''}">
                                 ${isOutOfStock ? 'نفدت الكمية' : `متوفر: ${p.stock}`}
                             </div>
@@ -2074,6 +2088,7 @@
             if (currentModalProduct.oldPrice && currentModalProduct.oldPrice > currentModalProduct.price) {
                 priceHtml += ` <span class="old-price">${currentModalProduct.oldPrice} ج.م</span>`;
             }
+            if (currentModalProduct._trend) priceHtml += ` <span class="free-ship-pill">🚚 شحن مجاني</span>`;
             document.getElementById('modalPriceBox').innerHTML = priceHtml;
 
             document.getElementById('modalShortDesc').innerText = currentModalProduct.desc;
@@ -2222,13 +2237,18 @@
             });
 
             document.getElementById('cartCount').innerText = totalCount;
-            if (cart.length > 0 && selectedGov) {
+            const fr = freeShipReason();
+            const shipEl = document.getElementById('cartShipLine');
+            if (cart.length > 0 && fr) {
+                document.getElementById('cartTotal').innerText = `${totalPrice} ج.م (شحن مجاني) = ${totalPrice} ج.م`;
+                shipEl.innerText = fr === 'trend' ? '🚚 شحن مجاني (طلبك فيه منتج تريندي)' : `🚚 شحن مجاني (طلبك فوق ${FREE_SHIP_OVER} ج.م)`;
+            } else if (cart.length > 0 && selectedGov) {
                 const sh = govShip();
                 document.getElementById('cartTotal').innerText = `${totalPrice} ج.م + ${sh} شحن = ${totalPrice + sh} ج.م`;
-                document.getElementById('cartShipLine').innerText = `الشحن: ${sh} ج.م`;
+                shipEl.innerText = `الشحن: ${sh} ج.م` + (totalPrice >= 700 ? ` — أضف ${FREE_SHIP_OVER + 1 - totalPrice} ج.م للشحن المجاني` : '');
             } else {
                 document.getElementById('cartTotal').innerText = `${totalPrice} ج.م`;
-                document.getElementById('cartShipLine').innerText = 'اختر المحافظة عشان يتضاف سعر الشحن للإجمالي';
+                shipEl.innerText = 'اختر المحافظة عشان يتضاف سعر الشحن للإجمالي' + (cart.length && totalPrice >= 700 ? ` — أو أضف ${FREE_SHIP_OVER + 1 - totalPrice} ج.م للشحن المجاني` : '');
             }
             fillGovSelect();
         }
@@ -2303,7 +2323,7 @@
                 const g = shippingList.find(x => x.en === selectedGov);
                 const sh = govShip();
                 message += `\n🚚 *المحافظة:* ${g ? g.ar : selectedGov}\n`;
-                message += `🚚 *الشحن:* ${sh} ج.م\n`;
+                message += `🚚 *الشحن:* ${freeShipReason() ? 'مجاني' : sh + ' ج.م'}\n`;
                 total += sh;
             }
             message += `\n💰 *الإجمالي النهائي:* ${total} ج.م\n\n`;
