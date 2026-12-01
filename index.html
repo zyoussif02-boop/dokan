@@ -1052,7 +1052,7 @@
             
             <div class="product-modal-body">
                 <div>
-                    <img id="modalMainImg" class="gallery-main-img" src="" alt="صورة المنتج">
+                    <img id="modalMainImg" class="gallery-main-img" src="" alt="صورة المنتج" onerror="this.onerror=null;this.src=PLACEHOLDER_IMG">
                     <div class="gallery-thumbs" id="modalThumbs"></div>
                 </div>
 
@@ -1250,6 +1250,19 @@
                     const pr = parseCSV(await res.text());
                     rows = rows.length ? rows.concat(pr.slice(1)) : pr;
                 }
+                // صور المنتجات: images-1.csv, -2.csv ... (Shopzawy Product ID, image_url)
+                const imgMap = {};
+                try {
+                    for (let part = 1; part <= 10; part++) {
+                        const ri = await fetch(`images-${part}.csv`, { cache: 'no-cache' });
+                        if (!ri.ok) break;
+                        const lines = (await ri.text()).split(/\r?\n/);
+                        for (let k = 1; k < lines.length; k++) {
+                            const c = lines[k].indexOf(',');
+                            if (c > 0) imgMap[lines[k].slice(0, c)] = lines[k].slice(c + 1).trim();
+                        }
+                    }
+                } catch (e) { console.error('تعذر تحميل الصور:', e); }
                 const head = rows[0];
                 const ix = n => head.indexOf(n);
                 const iId = ix('Shopzawy Product ID'), iName = ix('Name'), iAr = ix('Name AR'), iSku = ix('SKU'),
@@ -1272,10 +1285,13 @@
                         badge: '',
                         sizes: [],
                         desc: en + (brand && brand !== 'Generic' ? ' | ' + brand : ''),
-                        images: [PLACEHOLDER_IMG],
+                        images: [imgMap[f[iId]] || PLACEHOLDER_IMG],
+                        _hasImg: !!imgMap[f[iId]],
                         detailedDesc: `<p>${en}</p><p>SKU: ${cleanText(f[iSku])}</p>`
                     });
                 }
+                // المنتجات اللي ليها صورة تظهر الأول (الترتيب ثابت جوا كل مجموعة)
+                catalogList.sort((a, b) => (b._hasImg ? 1 : 0) - (a._hasImg ? 1 : 0));
             } catch (err) { console.error('تعذر تحميل الكتالوج:', err); }
             try {
                 const res = await fetch('shipping.json', { cache: 'no-cache' });
@@ -1543,7 +1559,7 @@
                             <div class="stock-badge ${isOutOfStock ? 'out' : ''}">
                                 ${isOutOfStock ? 'نفدت الكمية' : `متوفر: ${p.stock}`}
                             </div>
-                            <img src="${p.images[0]}" class="product-img" alt="${p.name}">
+                            <img src="${p.images[0]}" class="product-img" loading="lazy" alt="${p.name}" onerror="this.onerror=null;this.src=PLACEHOLDER_IMG">
                         </div>
                         <div class="product-details">
                             <div class="product-rating">
@@ -1630,7 +1646,7 @@
             
             currentModalProduct.images.forEach((imgSrc, idx) => {
                 thumbsContainer.innerHTML += `
-                    <img src="${imgSrc}" class="thumb-img ${idx === 0 ? 'active' : ''}" onclick="changeMainModalImg('${imgSrc}', this)">
+                    <img src="${imgSrc}" class="thumb-img ${idx === 0 ? 'active' : ''}" onerror="this.onerror=null;this.src=PLACEHOLDER_IMG" onclick="changeMainModalImg('${imgSrc}', this)">
                 `;
             });
 
@@ -1718,7 +1734,7 @@
 
                 container.innerHTML += `
                     <div class="cart-item">
-                        <img src="${item.images[0]}" class="cart-item-img">
+                        <img src="${item.images[0]}" class="cart-item-img" onerror="this.onerror=null;this.src=PLACEHOLDER_IMG">
                         <div class="cart-item-info">
                             <div class="cart-item-title">${item.name}</div>
                             ${item.size && item.size !== 'بدون مقاس' ? `<div class="cart-item-meta">المقاس: ${item.size}</div>` : ''}
@@ -1832,6 +1848,39 @@
         window.onload = function() {
             loadExtras().then(fetchProductsFromCloud);
         };
+    
+        // ===== زر الرجوع (History API): كل نافذة مفتوحة (منتج / سلة / إتمام الشراء) تاخد خطوة في السجل =====
+        (function () {
+            const LAYER_IDS = ['productModal', 'cartModal', 'checkoutModal'];
+            let stack = [];      // النوافذ المفتوحة بترتيب الفتح
+            let depth = 0;       // عدد الحالات اللي ضفناها في السجل
+            const isOpen = id => { const el = document.getElementById(id); return !!el && el.style.display === 'flex'; };
+            try { history.replaceState({ dokan: 0 }, ''); } catch (e) {}
+            function syncHist() {
+                stack = stack.filter(isOpen);
+                LAYER_IDS.forEach(id => { if (isOpen(id) && !stack.includes(id)) stack.push(id); });
+                while (depth < stack.length) { depth++; history.pushState({ dokan: depth }, ''); }
+                if (depth > stack.length) { const back = depth - stack.length; depth = stack.length; history.go(-back); }
+            }
+            window.addEventListener('popstate', function (e) {
+                const d = (e.state && e.state.dokan) || 0;
+                depth = d;
+                stack = stack.filter(isOpen);
+                while (stack.length > d) {
+                    const top = stack.pop();
+                    document.getElementById(top).style.display = 'none';
+                }
+            });
+            ['openProductModal', 'closeProductModal', 'toggleCart', 'openCheckoutModal', 'closeCheckoutModal'].forEach(function (name) {
+                const orig = window[name];
+                if (typeof orig !== 'function') return;
+                window[name] = function () {
+                    const r = orig.apply(this, arguments);
+                    setTimeout(syncHist, 0);
+                    return r;
+                };
+            });
+        })();
     </script>
 </body>
 </html>
