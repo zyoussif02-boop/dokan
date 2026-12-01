@@ -951,7 +951,7 @@
         <div class="store-controls">
             <div class="search-box">
                 <i class="fa-solid fa-magnifying-glass"></i>
-                <input type="text" id="searchInput" placeholder="ابحث عن ملابس، كوتشيات، أو منتجات..." oninput="filterAndSortProducts()">
+                <input type="text" id="searchInput" placeholder="ابحث عن ملابس، كوتشيات، أو منتجات..." oninput="debouncedFilter()">
             </div>
             <select id="sortSelect" class="sort-select" onchange="filterAndSortProducts()">
                 <option value="default">ترتيب الافتراضي</option>
@@ -1203,6 +1203,8 @@
         let shippingList = [];     // أسعار الشحن لكل محافظة
         let selectedGov = '';
         let visibleLimit = 60;
+        const CATALOG_PARTS = 4;   // عدد ملفات shopzawy-catalog-N.csv
+        const IMAGE_PARTS = 16;    // أقصى عدد ملفات images-N.csv (الملفات الناقصة بتتخطى)
         let lastResult = [];
         const PLACEHOLDER_IMG = 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400"><rect width="100%" height="100%" fill="#1f2937"/><text x="50%" y="50%" fill="#9ca3af" font-size="28" text-anchor="middle" font-family="sans-serif">Dokan</text></svg>');
         // هامش الربح حسب سعر الكتالوج (عدّل الحدود والنسب من هنا)
@@ -1615,20 +1617,31 @@
 
         function allProducts() { return productsList.concat(catalogList); }
 
+        // قارئ CSV سريع: السطور اللي مفيهاش علامات اقتباس بتتقسم مباشرة، والباقي بيتقرأ حرف حرف
         function parseCSV(text) {
-            const rows = []; let row = [], field = '', q = false;
             if (text.charCodeAt(0) === 0xFEFF) text = text.slice(1);
-            for (let i = 0; i < text.length; i++) {
-                const c = text[i];
-                if (q) {
-                    if (c === '"') { if (text[i + 1] === '"') { field += '"'; i++; } else q = false; }
+            const lines = text.split('\n');
+            const rows = [];
+            for (let i = 0; i < lines.length; i++) {
+                let line = lines[i];
+                if (line.charCodeAt(line.length - 1) === 13) line = line.slice(0, -1);
+                if (line === '') continue;
+                if (line.indexOf('"') < 0) { rows.push(line.split(',')); continue; }
+                // سطر فيه اقتباس: ضم السطور التالية لو الحقل مكمّل على سطر جديد
+                let quotes = (line.match(/"/g) || []).length;
+                while (quotes % 2 === 1 && i + 1 < lines.length) { i++; line += '\n' + lines[i].replace(/\r$/, ''); quotes = (line.match(/"/g) || []).length; }
+                const row = []; let field = '', q = false;
+                for (let k = 0; k < line.length; k++) {
+                    const c = line[k];
+                    if (q) {
+                        if (c === '"') { if (line[k + 1] === '"') { field += '"'; k++; } else q = false; }
+                        else field += c;
+                    } else if (c === '"') q = true;
+                    else if (c === ',') { row.push(field); field = ''; }
                     else field += c;
-                } else if (c === '"') q = true;
-                else if (c === ',') { row.push(field); field = ''; }
-                else if (c === '\n') { row.push(field); rows.push(row); row = []; field = ''; }
-                else if (c !== '\r') field += c;
+                }
+                row.push(field); rows.push(row);
             }
-            if (field !== '' || row.length) { row.push(field); rows.push(row); }
             return rows;
         }
 
@@ -1640,25 +1653,25 @@
         async function loadExtras() {
             try {
                 // الكتالوج مقسّم على ملفات shopzawy-catalog-1.csv, -2.csv ... (كل ملف فيه نفس العناوين)
+                // كل ملفات الكتالوج والصور بتتحمّل مع بعض (مش ورا بعض)
+                const getPart = async (name) => {
+                    try { const r = await fetch(name); return r.ok ? await r.text() : null; } catch (e) { return null; }
+                };
+                const catTexts = await Promise.all(Array.from({ length: CATALOG_PARTS }, (_, i) => getPart(`shopzawy-catalog-${i + 1}.csv`)));
+                const imgPromise = Promise.all(Array.from({ length: IMAGE_PARTS }, (_, i) => getPart(`images-${i + 1}.csv`)));
                 let rows = [];
-                for (let part = 1; part <= 20; part++) {
-                    const res = await fetch(`shopzawy-catalog-${part}.csv`, { cache: 'no-cache' });
-                    if (!res.ok) break;
-                    const pr = parseCSV(await res.text());
-                    rows = rows.length ? rows.concat(pr.slice(1)) : pr;
-                }
+                catTexts.forEach(t => { if (!t) return; const pr = parseCSV(t); rows = rows.length ? rows.concat(pr.slice(1)) : pr; });
                 // صور المنتجات: images-1.csv, -2.csv ... (Shopzawy Product ID, image_url)
                 const imgMap = {};
                 try {
-                    for (let part = 1; part <= 40; part++) {
-                        const ri = await fetch(`images-${part}.csv`, { cache: 'no-cache' });
-                        if (!ri.ok) break;
-                        const lines = (await ri.text()).split(/\r?\n/);
+                    (await imgPromise).forEach(t => {
+                        if (!t) return;
+                        const lines = t.split(/\r?\n/);
                         for (let k = 1; k < lines.length; k++) {
                             const c = lines[k].indexOf(',');
                             if (c > 0) imgMap[lines[k].slice(0, c)] = lines[k].slice(c + 1).trim();
                         }
-                    }
+                    });
                 } catch (e) { console.error('تعذر تحميل الصور:', e); }
                 const head = rows[0];
                 const ix = n => head.indexOf(n);
@@ -1936,16 +1949,31 @@
         // قديم: نسيناه عشان أي استدعاء قديم ما يكسرش
         function setCategory(cat) { currentGroup = 'الكل'; currentCategory = cat; updateCategoriesFilter(); filterAndSortProducts(); }
 
+        // تطبيع النص العربي/الإنجليزي للبحث: تشكيل، همزات، ياء/ألف مقصورة، تاء مربوطة، أرقام هندية
+        function normSearch(t) {
+            return String(t || '').toLowerCase()
+                .replace(/[\u064B-\u065F\u0670\u0640]/g, '')
+                .replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/ؤ/g, 'و').replace(/ئ/g, 'ي')
+                .replace(/[٠-٩]/g, d => String('٠١٢٣٤٥٦٧٨٩'.indexOf(d)))
+                .replace(/\s+/g, ' ').trim();
+        }
+        function searchText(p) {
+            if (p._s === undefined) p._s = normSearch([p.name, p.desc, arCat(p.category), prodGroup(p)].join(' '));
+            return p._s;
+        }
+        let searchTimer = null;
+        function debouncedFilter() { clearTimeout(searchTimer); searchTimer = setTimeout(filterAndSortProducts, 250); }
+
         function filterAndSortProducts() {
             const searchInput = document.getElementById('searchInput');
             const sortSelect = document.getElementById('sortSelect');
             
-            const searchVal = searchInput ? searchInput.value.toLowerCase() : '';
+            const searchTokens = normSearch(searchInput ? searchInput.value : '').split(' ').filter(Boolean);
             const sortVal = sortSelect ? sortSelect.value : 'default';
 
             let result = allProducts().filter(p => {
                 const matchesCat = (currentGroup === 'الكل' || prodGroup(p) === currentGroup) && (currentCategory === 'الكل' || (currentCategory === '__other__' ? smallSet.has(p.category) : p.category === currentCategory));
-                const matchesSearch = p.name.toLowerCase().includes(searchVal) || p.desc.toLowerCase().includes(searchVal);
+                const matchesSearch = !searchTokens.length || (() => { const t = searchText(p); return searchTokens.every(w => t.includes(w)); })();
                 return matchesCat && matchesSearch;
             });
 
@@ -1975,6 +2003,7 @@
                 return;
             }
 
+            let html = '';
             products.slice(0, visibleLimit).forEach(p => {
                 const isOutOfStock = p.stock <= 0;
                 let badgeHTML = '';
@@ -1985,14 +2014,14 @@
                     badgeHTML = `<div class="discount-badge">خصم ${discount}%</div>`;
                 }
 
-                grid.innerHTML += `
+                html += `
                     <div class="product-card" onclick="openProductModal(${p.id})">
                         <div class="product-img-wrapper">
                             ${badgeHTML}
                             <div class="stock-badge ${isOutOfStock ? 'out' : ''}">
                                 ${isOutOfStock ? 'نفدت الكمية' : `متوفر: ${p.stock}`}
                             </div>
-                            <img src="${p.images[0]}" class="product-img" loading="lazy" alt="${p.name}" onerror="this.onerror=null;this.src=PLACEHOLDER_IMG">
+                            <img src="${p.images[0]}" class="product-img" loading="lazy" decoding="async" alt="${p.name}" onerror="this.onerror=null;this.src=PLACEHOLDER_IMG">
                         </div>
                         <div class="product-details">
                             <div class="product-rating">
@@ -2018,8 +2047,9 @@
                 `;
             });
             if (products.length > visibleLimit) {
-                grid.innerHTML += `<div style="grid-column:1/-1; text-align:center; padding:10px;"><button class="add-cart-btn" style="max-width:260px; margin:0 auto;" onclick="loadMoreProducts()">عرض المزيد (${products.length - visibleLimit} منتج)</button></div>`;
+                html += `<div style="grid-column:1/-1; text-align:center; padding:10px;"><button class="add-cart-btn" style="max-width:260px; margin:0 auto;" onclick="loadMoreProducts()">عرض المزيد (${products.length - visibleLimit} منتج)</button></div>`;
             }
+            grid.innerHTML = html;
         }
 
         function openProductModal(id) {
@@ -2279,7 +2309,13 @@
 
         // بدء التشغيل عند تحميل الصفحة
         window.onload = function() {
-            loadExtras().then(fetchProductsFromCloud);
+            // منتجاتك من السحابة بتظهر فورًا، والكتالوج بيتحمّل جنبها وبعدين الصفحة بتتحدّث
+            const t0 = performance.now();
+            Promise.all([fetchProductsFromCloud(), loadExtras()]).then(() => {
+                updateCategoriesFilter();
+                filterAndSortProducts();
+                window.__loadMs = Math.round(performance.now() - t0);
+            });
         };
     
         // ===== زر الرجوع (History API): كل نافذة مفتوحة (منتج / سلة / إتمام الشراء) تاخد خطوة في السجل =====
