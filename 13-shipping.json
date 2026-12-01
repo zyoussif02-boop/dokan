@@ -1,0 +1,158 @@
+[
+ {
+  "en": "Alexandria",
+  "ar": "الإسكندرية",
+  "real": 108,
+  "pay": 58
+ },
+ {
+  "en": "Assiut",
+  "ar": "أسيوط",
+  "real": 135,
+  "pay": 85
+ },
+ {
+  "en": "Aswan",
+  "ar": "أسوان",
+  "real": 155,
+  "pay": 105
+ },
+ {
+  "en": "Beheira",
+  "ar": "البحيرة",
+  "real": 115,
+  "pay": 65
+ },
+ {
+  "en": "Beni Suef",
+  "ar": "بني سويف",
+  "real": 135,
+  "pay": 85
+ },
+ {
+  "en": "Cairo",
+  "ar": "القاهرة",
+  "real": 99,
+  "pay": 49
+ },
+ {
+  "en": "Dakahlia",
+  "ar": "الدقهلية",
+  "real": 115,
+  "pay": 65
+ },
+ {
+  "en": "Damietta",
+  "ar": "دمياط",
+  "real": 115,
+  "pay": 65
+ },
+ {
+  "en": "Fayoum",
+  "ar": "الفيوم",
+  "real": 135,
+  "pay": 85
+ },
+ {
+  "en": "Gharbia",
+  "ar": "الغربية",
+  "real": 115,
+  "pay": 65
+ },
+ {
+  "en": "Giza",
+  "ar": "الجيزة",
+  "real": 99,
+  "pay": 49
+ },
+ {
+  "en": "Ismailia",
+  "ar": "الإسماعيلية",
+  "real": 108,
+  "pay": 58
+ },
+ {
+  "en": "Kafr el Sheikh",
+  "ar": "كفر الشيخ",
+  "real": 115,
+  "pay": 65
+ },
+ {
+  "en": "Luxor",
+  "ar": "الأقصر",
+  "real": 155,
+  "pay": 105
+ },
+ {
+  "en": "Marsa Matrouh",
+  "ar": "مرسى مطروح",
+  "real": 160,
+  "pay": 110
+ },
+ {
+  "en": "Menoufia",
+  "ar": "المنوفية",
+  "real": 115,
+  "pay": 65
+ },
+ {
+  "en": "Minya",
+  "ar": "المنيا",
+  "real": 135,
+  "pay": 85
+ },
+ {
+  "en": "North Sinai",
+  "ar": "شمال سيناء",
+  "real": 160,
+  "pay": 110
+ },
+ {
+  "en": "Port Said",
+  "ar": "بورسعيد",
+  "real": 108,
+  "pay": 58
+ },
+ {
+  "en": "Qalyubia",
+  "ar": "القليوبية",
+  "real": 115,
+  "pay": 65
+ },
+ {
+  "en": "Qena",
+  "ar": "قنا",
+  "real": 155,
+  "pay": 105
+ },
+ {
+  "en": "Red Sea",
+  "ar": "البحر الأحمر",
+  "real": 155,
+  "pay": 105
+ },
+ {
+  "en": "Sharqiya",
+  "ar": "الشرقية",
+  "real": 115,
+  "pay": 65
+ },
+ {
+  "en": "Sohag",
+  "ar": "سوهاج",
+  "real": 135,
+  "pay": 85
+ },
+ {
+  "en": "South Sinai",
+  "ar": "جنوب سيناء",
+  "real": 155,
+  "pay": 105
+ },
+ {
+  "en": "Suez",
+  "ar": "السويس",
+  "real": 108,
+  "pay": 58
+ }
+]
