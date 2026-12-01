@@ -1226,7 +1226,32 @@
         }
         const TREND_EXTRA = 80;            // زيادة على أسعار التريندي (بتغطي الشحن المجاني)
         const FREE_SHIP_OVER = 1000;       // شحن مجاني لو إجمالي المنتجات أكتر من كده
+        const CART_KEY = 'dokan_cart_v1';
         let cart = [];
+        function saveCart() {
+            try { localStorage.setItem(CART_KEY, JSON.stringify({ cart: cart.map(i => ({ id: i.id, name: i.name, price: i.price, images: (i.images || []).slice(0, 1), size: i.size, qty: i.qty, stock: i.stock, _trend: !!i._trend, desc: i.desc, category: i.category })), gov: selectedGov })); } catch (e) {}
+        }
+        function loadSavedCart() {
+            try {
+                const d = JSON.parse(localStorage.getItem(CART_KEY) || 'null');
+                if (!d) return;
+                if (Array.isArray(d.cart)) cart = d.cart.filter(i => i && i.id !== undefined && i.qty > 0 && i.price >= 0 && i.images && i.images.length);
+                if (d.gov) selectedGov = d.gov;
+            } catch (e) {}
+        }
+        loadSavedCart();
+        // بعد ما الكتالوج يتحمّل: نحدّث سعر/صورة/تريندي المنتجات اللي في السلة ونشيل اللي اتحذف
+        function syncCartWithCatalog() {
+            if (!cart.length) return;
+            const map = new Map(allProducts().map(p => [p.id, p]));
+            cart = cart.filter(i => {
+                const p = map.get(i.id);
+                if (!p || p.name !== i.name) return true;   // مش لاقيه بنفس الاسم: سيبه زي ما هو
+                if (p.stock <= 0) return false;
+                i.price = p.price; i._trend = !!p._trend; i.images = p.images; i.stock = p.stock;
+                return true;
+            });
+        }
         let currentModalProduct = null;
         let currentModalQty = 1;
         let selectedSize = '';
@@ -1737,6 +1762,7 @@
 
         function changeGov(val) {
             selectedGov = val;
+            saveCart();
             renderModalTotal();
             updateCart();
         }
@@ -2251,6 +2277,7 @@
                 shipEl.innerText = 'اختر المحافظة عشان يتضاف سعر الشحن للإجمالي' + (cart.length && totalPrice >= 700 ? ` — أو أضف ${FREE_SHIP_OVER + 1 - totalPrice} ج.م للشحن المجاني` : '');
             }
             fillGovSelect();
+            saveCart();
         }
 
         function toggleCart(forceOpen = false) {
@@ -2334,6 +2361,8 @@
 
             const encodedMessage = encodeURIComponent(message);
             window.open(`https://wa.me/201271368664?text=${encodedMessage}`, '_blank');
+            cart = []; updateCart();
+            try { closeCheckoutModal(); } catch (e) {}
         }
 
         // بدء التشغيل عند تحميل الصفحة
@@ -2343,6 +2372,8 @@
             Promise.all([fetchProductsFromCloud(), loadExtras()]).then(() => {
                 updateCategoriesFilter();
                 filterAndSortProducts();
+                syncCartWithCatalog();
+                updateCart();
                 window.__loadMs = Math.round(performance.now() - t0);
             });
         };
