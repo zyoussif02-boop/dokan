@@ -1227,18 +1227,18 @@
         // تجميع أقسام الكتالوج (362 قسم بالإنجليزي) في مجموعات عربية. الترتيب مهم: أول تطابق يكسب.
         const CATEGORY_GROUPS = [
             ['ساعات', /watch|clock/i],
-            ['إضاءة', /light|lamp|chandelier|bulb/i],
-            ['سيارات وأدوات', /\bcar\b|car care|auto|tool|drill|vehicle|motor|repair|hardware|plumb|\block|adhesive|sealer|access control/i],
+            ['منزل وديكور', /light|lamp|chandelier|bulb/i],
+            ['مستلزمات وأدوات', /\bcar\b|car care|auto|tool|drill|vehicle|motor|repair|hardware|plumb|\block|adhesive|sealer|access control/i],
             ['عطور', /fragrance|perfume|mist|oud|oudh|attar|bakhoor|incense|cologne|deodorant|spray/i],
-            ['أطفال وألعاب', /kid|baby|boys|girls|toy|infant|toddler|newborn|breast|game|puzzle|doll/i],
+            ['أطفال وألعاب', /أطفال|ولادي|بناتي|kid|baby|boys|girls|toy|infant|toddler|newborn|breast|game|puzzle|doll/i],
             ['رياضة وخروجات', /exercise|fitness|sport|camping|hiking|swim|diving|bike|cycling|fishing|yoga|gym|outdoor|boat/i],
-            ['جمال وعناية', /hair|scalp|skin|serum|moistur|cleanser|sunscreen|lotion|shampoo|body|makeup|lip|eye|nail|beauty|face|mask|cream|soap|wash|toothpaste|oral|shav|razor|toner|wax|cosmetic|brush|bath|conditioner|wig|extension|essence|scrub|peel|styling|blusher|bronzer|concealer|foundation|powder|hygiene|lens|massage/i],
-            ['أزياء وإكسسوارات', /shoe|dress|shirt|wear|bag|wallet|belt|hat|cloth|pant|jacket|lingerie|nightwear|underwear|sock|scarf|jewel|glass|sunglass|eyewear|sandal|boot|sneaker|abaya|hijab|coat|sweater|\btop|skirt|suit|accessor|ring|necklace|bracelet|earring|\bcap\b|glove|\btie|robe|pajama|hood|corset|legging|fashion|fur\b/i],
+            ['جمال وصحة', /hair|scalp|skin|serum|moistur|cleanser|sunscreen|lotion|shampoo|body|makeup|lip|eye|nail|beauty|face|mask|cream|soap|wash|toothpaste|oral|shav|razor|toner|wax|cosmetic|brush|bath|conditioner|wig|extension|essence|scrub|peel|styling|blusher|bronzer|concealer|foundation|powder|hygiene|lens|massage/i],
+            ['أزياء وإكسسوارات', /shoe|dress|shirt|wear|bag|wallet|belt|hat|cloth|pant|jacket|lingerie|nightwear|underwear|sock|scarf|jewel|glass|sunglass|eyewear|sandal|boot|sneaker|abaya|hijab|coat|sweater|\btop|skirt|suit|accessor|ring|necklace|bracelet|earring|\bcap\b|glove|\btie|robe|pajama|hood|corset|legging|fashion|fur\b|أحذية|حذاء|كوتشي|ملابس|حقائب|شنط|تيشرت|سويت|فساتين/i],
             ['إلكترونيات وأجهزة', /electronic|phone|appliance|cable|charger|speaker|camera|headphone|headset|earphone|computer|laptop|gaming|fan\b|heater|blender|coffee|kettle|mixer|oven|fryer|vacuum|iron\b|cooler|\btv\b|television|projector|screen|smart|battery|power|printer|keyboard|mouse|usb|router|trimmer|dryer|straightener|radio|humidifier|refriger|freezer|toaster|juicer|griddle|scale|monitor|controller/i],
-            ['المنزل والمطبخ', /kitchen|mug|tableware|dinner|food|duvet|bed|furniture|home|storage|cook|towel|curtain|carpet|flask|cup|plate|dish|pot\b|pan\b|knife|cutlery|sofa|chair|table|mattress|pillow|blanket|organi|clean|laundry|garden|vase|frame|candle|rug|tray|rack|holder|hook|bakeware|mop|living|dining|strainer|casserole|chopper|coaster/i],
-            ['هدايا وديكور', /decor|trophy|trophies|keychain|3d|figure|artifact|flower|wall art|couple|gift|statue/i],
-            ['مكتبية', /office|stationery|\bpen\b|notebook|paper|school|craft/i],
-            ['صحة', /health|vitamin|supplement|medical|pharma|herb|nutrition|protein/i]
+            ['منزل وديكور', /kitchen|mug|tableware|dinner|food|duvet|bed|furniture|home|storage|cook|towel|curtain|carpet|flask|cup|plate|dish|pot\b|pan\b|knife|cutlery|sofa|chair|table|mattress|pillow|blanket|organi|clean|laundry|garden|vase|frame|candle|rug|tray|rack|holder|hook|bakeware|mop|living|dining|strainer|casserole|chopper|coaster/i],
+            ['منزل وديكور', /decor|trophy|trophies|keychain|3d|figure|artifact|flower|wall art|couple|gift|statue/i],
+            ['مستلزمات وأدوات', /office|stationery|\bpen\b|notebook|paper|school|craft/i],
+            ['جمال وصحة', /health|vitamin|supplement|medical|pharma|herb|nutrition|protein/i]
         ];
         // ترجمة أسماء الأقسام الفرعية (الاسم في الكتالوج بالإنجليزي : الاسم بالعربي). عدّل هنا لتغيير أي اسم.
         const CAT_AR = {
@@ -1882,7 +1882,9 @@
             }
         }
 
-        function prodGroup(p) { return p.group || p.category; }
+        function prodGroup(p) { return p.group || groupOf(p.category || ''); }
+        const MIN_SUB = 30;   // أي قسم فرعي أقل من كده بيتجمع في شيبس "أخرى" جوا المجموعة
+        let smallSet = new Set();
 
         function updateCategoriesFilter() {
             const filterContainer = document.getElementById('categoryFilter');
@@ -1901,12 +1903,16 @@
             if (currentGroup !== 'الكل') {
                 const sc = {};
                 all.filter(p => prodGroup(p) === currentGroup).forEach(p => { sc[p.category] = (sc[p.category] || 0) + 1; });
-                subNames = Object.keys(sc).sort((x, y) => sc[y] - sc[x]);
-                if (subNames.length > 1) {
+                const allSubs = Object.keys(sc).sort((x, y) => sc[y] - sc[x]);
+                subNames = allSubs.filter(c => sc[c] >= MIN_SUB);
+                smallSet = new Set(allSubs.filter(c => sc[c] < MIN_SUB));
+                const smallCount = allSubs.filter(c => sc[c] < MIN_SUB).reduce((a, c) => a + sc[c], 0);
+                if (subNames.length > 1 || (subNames.length === 1 && smallCount)) {
                     let sh = `<button class="cat-btn ${currentCategory === 'الكل' ? 'active' : ''}" onclick="setSubIdx(-1)">كل ${currentGroup}</button>`;
                     subNames.slice(0, 60).forEach((c, i) => {
                         sh += `<button class="cat-btn ${c === currentCategory ? 'active' : ''}" onclick="setSubIdx(${i})">${arCat(c)}<span class="cat-count">${sc[c]}</span></button>`;
                     });
+                    if (smallCount) sh += `<button class="cat-btn ${currentCategory === '__other__' ? 'active' : ''}" onclick="setSubIdx(-2)">أخرى<span class="cat-count">${smallCount}</span></button>`;
                     sub.innerHTML = sh;
                 } else { sub.innerHTML = ''; }
             } else { sub.innerHTML = ''; }
@@ -1922,7 +1928,7 @@
         }
 
         function setSubIdx(i) {
-            currentCategory = i < 0 ? 'الكل' : subNames[i];
+            currentCategory = i === -2 ? '__other__' : (i < 0 ? 'الكل' : subNames[i]);
             updateCategoriesFilter();
             filterAndSortProducts();
         }
@@ -1938,7 +1944,7 @@
             const sortVal = sortSelect ? sortSelect.value : 'default';
 
             let result = allProducts().filter(p => {
-                const matchesCat = (currentGroup === 'الكل' || prodGroup(p) === currentGroup) && (currentCategory === 'الكل' || p.category === currentCategory);
+                const matchesCat = (currentGroup === 'الكل' || prodGroup(p) === currentGroup) && (currentCategory === 'الكل' || (currentCategory === '__other__' ? smallSet.has(p.category) : p.category === currentCategory));
                 const matchesSearch = p.name.toLowerCase().includes(searchVal) || p.desc.toLowerCase().includes(searchVal);
                 return matchesCat && matchesSearch;
             });
