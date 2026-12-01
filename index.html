@@ -1084,11 +1084,6 @@
                         <button class="qty-btn" onclick="changeModalQty(1)">+</button>
                     </div>
 
-                    <!-- المحافظة والشحن -->
-                    <div class="size-selector" style="margin-top:12px;">
-                        <label>اختر المحافظة لحساب الشحن:</label>
-                        <select id="modalGov" class="sort-select" style="width:100%;" onchange="changeGov(this.value)"></select>
-                    </div>
                     <div id="modalTotalBox" style="margin-top:10px; font-weight:800; color:#fff; font-size:14px;"></div>
 
                     <button class="add-cart-btn" id="modalAddCartBtn" onclick="addCurrentModalToCart()" style="padding:13px; margin-top:15px; font-size:15px; background:var(--primary-color); color:#000;">
@@ -1116,6 +1111,11 @@
             <div class="cart-items" id="cartItems"></div>
 
             <div class="cart-footer">
+                <div style="background:rgba(255,255,255,0.06); border:2px solid var(--primary-color); border-radius:14px; padding:14px; margin-bottom:14px;">
+                    <label for="cartGov" style="display:block; font-size:17px; font-weight:900; color:#fff; margin-bottom:10px;"><i class="fa-solid fa-truck-fast"></i> اختر المحافظة لحساب الشحن:</label>
+                    <select id="cartGov" onchange="changeGov(this.value)" style="width:100%; padding:14px; font-size:17px; font-weight:800; border-radius:10px; border:2px solid var(--primary-color); background:#111827; color:#fff;"></select>
+                    <div id="cartShipLine" style="margin-top:10px; font-size:15px; font-weight:800; color:#fbbf24;"></div>
+                </div>
                 <div style="display:flex; justify-content:space-between; font-weight:800; font-size:16px; margin-bottom:15px; color:#fff;">
                     <span>الإجمالي:</span>
                     <span id="cartTotal" style="color:var(--primary-color);">0 ج.م</span>
@@ -1281,6 +1281,7 @@
                 const res = await fetch('shipping.json', { cache: 'no-cache' });
                 shippingList = await res.json();
             } catch (err) { console.error('تعذر تحميل أسعار الشحن:', err); }
+            fillGovSelect();
         }
 
         function govShip() {
@@ -1299,15 +1300,14 @@
             if (!box || !currentModalProduct) return;
             const sub = currentModalProduct.price * currentModalQty;
             if (!selectedGov) {
-                box.innerText = `الإجمالي: ${sub} ج.م (اختر المحافظة لإضافة الشحن)`;
+                box.innerText = `الإجمالي: ${sub} ج.م`;
             } else {
-                const sh = govShip();
-                box.innerText = `${sub} ج.م + ${sh} شحن = ${sub + sh} ج.م`;
+                box.innerText = `الإجمالي: ${sub} ج.م (الشحن يُضاف في السلة)`;
             }
         }
 
         function fillGovSelect() {
-            const sel = document.getElementById('modalGov');
+            const sel = document.getElementById('cartGov');
             if (!sel) return;
             sel.innerHTML = '<option value="">-- اختر المحافظة --</option>' +
                 shippingList.map(g => `<option value="${g.en}" ${g.en === selectedGov ? 'selected' : ''}>${g.ar} (${g.pay} ج.م)</option>`).join('');
@@ -1737,9 +1737,12 @@
             if (cart.length > 0 && selectedGov) {
                 const sh = govShip();
                 document.getElementById('cartTotal').innerText = `${totalPrice} ج.م + ${sh} شحن = ${totalPrice + sh} ج.م`;
+                document.getElementById('cartShipLine').innerText = `الشحن: ${sh} ج.م`;
             } else {
                 document.getElementById('cartTotal').innerText = `${totalPrice} ج.م`;
+                document.getElementById('cartShipLine').innerText = 'اختر المحافظة عشان يتضاف سعر الشحن للإجمالي';
             }
+            fillGovSelect();
         }
 
         function toggleCart(forceOpen = false) {
@@ -1755,6 +1758,12 @@
         function openCheckoutModal() {
             if (cart.length === 0) {
                 alert('سلة المشتريات فارغة!');
+                return;
+            }
+            if (!selectedGov) {
+                alert('اختر المحافظة الأول عشان يتحسب الشحن');
+                const gs = document.getElementById('cartGov');
+                if (gs) gs.focus();
                 return;
             }
             toggleCart(); // إغلاق سلة المنتجات
@@ -1780,6 +1789,10 @@
 
             if (!name || !phone || !address) {
                 alert('يرجى ملء جميع بيانات الشحن (الاسم، الهاتف، العنوان)');
+                return;
+            }
+            if (!selectedGov) {
+                alert('اختر المحافظة من السلة الأول');
                 return;
             }
 
