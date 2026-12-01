@@ -287,6 +287,12 @@
         .category-filter.sub .cat-btn { font-size: 12.5px; padding: 6px 14px; background: transparent; }
         .free-ship-tag { position: absolute; bottom: 8px; right: 8px; z-index: 2; background: #16a34a; color: #fff; font-size: 11px; font-weight: 800; padding: 3px 9px; border-radius: 12px; }
         .free-ship-pill { display: inline-block; background: #16a34a; color: #fff; font-size: 12px; font-weight: 800; padding: 3px 10px; border-radius: 12px; margin-inline-start: 8px; }
+        .fs-bar { height: 6px; border-radius: 6px; background: rgba(255,255,255,.12); overflow: hidden; }
+        .fs-fill { height: 100%; border-radius: 6px; background: linear-gradient(90deg,#10b981,#34d399); transition: width .3s; margin-inline-start: 0; }
+        .fs-text { margin-top: 6px; font-size: 13px; font-weight: 700; color: #d1d5db; }
+        .fs-text b { color: #34d399; }
+        .fs-text.ok { color: #34d399; }
+        .fs-sub { margin-top: 3px; font-size: 11.5px; color: #9ca3af; }
         .cat-btn.trend { border-color: #ff6a00; color: #ff8a3d; font-weight: 700; }
         .cat-btn.trend.active, .cat-btn.trend:hover { background: linear-gradient(135deg,#ff6a00,#ffb000); color: #000; border-color: #ff6a00; }
         .cat-btn .cat-count { opacity: .65; font-weight: 400; font-size: 11.5px; margin-inline-start: 4px; }
@@ -1126,7 +1132,7 @@
                 <div style="background:rgba(255,255,255,0.06); border:2px solid var(--primary-color); border-radius:14px; padding:14px; margin-bottom:14px;">
                     <label for="cartGov" style="display:block; font-size:17px; font-weight:900; color:#fff; margin-bottom:10px;"><i class="fa-solid fa-truck-fast"></i> اختر المحافظة لحساب الشحن:</label>
                     <select id="cartGov" onchange="changeGov(this.value)" style="width:100%; padding:14px; font-size:17px; font-weight:800; border-radius:10px; border:2px solid var(--primary-color); background:#111827; color:#fff;"></select>
-                    <div id="cartShipLine" style="margin-top:10px; font-size:15px; font-weight:800; color:#fbbf24;"></div>
+                    <div id="cartShipLine" style="margin-top:10px;"></div>
                 </div>
                 <div style="display:flex; justify-content:space-between; font-weight:800; font-size:16px; margin-bottom:15px; color:#fff;">
                     <span>الإجمالي:</span>
@@ -2265,16 +2271,23 @@
             document.getElementById('cartCount').innerText = totalCount;
             const fr = freeShipReason();
             const shipEl = document.getElementById('cartShipLine');
+            const bar = (pct, cls) => `<div class="fs-bar"><div class="fs-fill ${cls}" style="width:${pct}%"></div></div>`;
             if (cart.length > 0 && fr) {
                 document.getElementById('cartTotal').innerText = `${totalPrice} ج.م (شحن مجاني) = ${totalPrice} ج.م`;
-                shipEl.innerText = fr === 'trend' ? '🚚 شحن مجاني (طلبك فيه منتج تريندي)' : `🚚 شحن مجاني (طلبك فوق ${FREE_SHIP_OVER} ج.م)`;
-            } else if (cart.length > 0 && selectedGov) {
-                const sh = govShip();
-                document.getElementById('cartTotal').innerText = `${totalPrice} ج.م + ${sh} شحن = ${totalPrice + sh} ج.م`;
-                shipEl.innerText = `الشحن: ${sh} ج.م` + (totalPrice >= 700 ? ` — أضف ${FREE_SHIP_OVER + 1 - totalPrice} ج.م للشحن المجاني` : '');
+                shipEl.innerHTML = bar(100, 'ok') + `<div class="fs-text ok">🚚 شحن مجاني ✓ ${fr === 'trend' ? '(منتج تريندي في طلبك)' : ''}</div>`;
+            } else if (cart.length > 0) {
+                const left = FREE_SHIP_OVER + 1 - totalPrice;
+                const pct = Math.max(3, Math.min(100, Math.round(totalPrice / FREE_SHIP_OVER * 100)));
+                if (selectedGov) {
+                    const sh = govShip();
+                    document.getElementById('cartTotal').innerText = `${totalPrice} ج.م + ${sh} شحن = ${totalPrice + sh} ج.م`;
+                } else {
+                    document.getElementById('cartTotal').innerText = `${totalPrice} ج.م`;
+                }
+                shipEl.innerHTML = bar(pct, '') + `<div class="fs-text">باقي <b>${left} ج.م</b> للشحن المجاني</div>` + (selectedGov ? '' : `<div class="fs-sub">اختر المحافظة عشان يتحسب الشحن</div>`);
             } else {
                 document.getElementById('cartTotal').innerText = `${totalPrice} ج.م`;
-                shipEl.innerText = 'اختر المحافظة عشان يتضاف سعر الشحن للإجمالي' + (cart.length && totalPrice >= 700 ? ` — أو أضف ${FREE_SHIP_OVER + 1 - totalPrice} ج.م للشحن المجاني` : '');
+                shipEl.innerHTML = '';
             }
             fillGovSelect();
             saveCart();
