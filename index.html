@@ -285,6 +285,8 @@
         .category-filter.sub:empty { display: none; }
         .category-filter.sub .cat-btn.active { background: var(--primary-color); color: #000; border-color: var(--primary-color); }
         .category-filter.sub .cat-btn { font-size: 12.5px; padding: 6px 14px; background: transparent; }
+        .cat-btn.trend { border-color: #ff6a00; color: #ff8a3d; font-weight: 700; }
+        .cat-btn.trend.active, .cat-btn.trend:hover { background: linear-gradient(135deg,#ff6a00,#ffb000); color: #000; border-color: #ff6a00; }
         .cat-btn .cat-count { opacity: .65; font-weight: 400; font-size: 11.5px; margin-inline-start: 4px; }
         .category-filter { scrollbar-width: none; -webkit-overflow-scrolling: touch; }
         .category-filter::-webkit-scrollbar { display: none; }
@@ -1204,6 +1206,8 @@
         let selectedGov = '';
         let visibleLimit = 60;
         const CATALOG_PARTS = 4;   // عدد ملفات shopzawy-catalog-N.csv
+        const TREND = 'تريندي';   // مجموعة خاصة: منتجات من trendy.csv (IDs بس)
+        let trendSet = new Set();
         const IMAGE_PARTS = 16;    // أقصى عدد ملفات images-N.csv (الملفات الناقصة بتتخطى)
         let lastResult = [];
         const PLACEHOLDER_IMG = 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400"><rect width="100%" height="100%" fill="#1f2937"/><text x="50%" y="50%" fill="#9ca3af" font-size="28" text-anchor="middle" font-family="sans-serif">Dokan</text></svg>');
@@ -1659,6 +1663,7 @@
                 };
                 const catTexts = await Promise.all(Array.from({ length: CATALOG_PARTS }, (_, i) => getPart(`shopzawy-catalog-${i + 1}.csv`)));
                 const imgPromise = Promise.all(Array.from({ length: IMAGE_PARTS }, (_, i) => getPart(`images-${i + 1}.csv`)));
+                try { const tt = await getPart('trendy.csv'); if (tt) tt.split(/\r?\n/).slice(1).forEach(l => { l = l.trim(); if (l) trendSet.add(l); }); } catch (e) {}
                 let rows = [];
                 catTexts.forEach(t => { if (!t) return; const pr = parseCSV(t); rows = rows.length ? rows.concat(pr.slice(1)) : pr; });
                 // صور المنتجات: images-1.csv, -2.csv ... (Shopzawy Product ID, image_url)
@@ -1698,6 +1703,7 @@
                         desc: en + (brand && brand !== 'Generic' ? ' | ' + brand : ''),
                         images: [imgMap[f[iId]] || PLACEHOLDER_IMG],
                         _hasImg: !!imgMap[f[iId]],
+                        _trend: trendSet.has(f[iId]),
                         detailedDesc: `<p>${en}</p><p>SKU: ${cleanText(f[iSku])}</p>`
                     });
                 }
@@ -1896,6 +1902,7 @@
         }
 
         function prodGroup(p) { return p.group || groupOf(p.category || ''); }
+        function inGroup(p, g) { return g === 'الكل' || (g === TREND ? !!p._trend : prodGroup(p) === g); }
         const MIN_SUB = 30;   // أي قسم فرعي أقل من كده بيتجمع في شيبس "أخرى" جوا المجموعة
         let smallSet = new Set();
 
@@ -1905,17 +1912,19 @@
             const all = allProducts();
             const gc = {};
             all.forEach(p => { const g = prodGroup(p); gc[g] = (gc[g] || 0) + 1; });
+            const trendN = all.filter(p => p._trend).length;
             groupNames = Object.keys(gc).sort((x, y) => (x === 'أخرى') - (y === 'أخرى') || gc[y] - gc[x]);
+            if (trendN) { groupNames.unshift(TREND); gc[TREND] = trendN; }
             let html = `<button class="cat-btn ${currentGroup === 'الكل' ? 'active' : ''}" onclick="setGroupIdx(-1)">الكل<span class="cat-count">${all.length}</span></button>`;
             groupNames.forEach((g, i) => {
-                html += `<button class="cat-btn ${g === currentGroup ? 'active' : ''}" onclick="setGroupIdx(${i})">${g}<span class="cat-count">${gc[g]}</span></button>`;
+                html += `<button class="cat-btn ${g === TREND ? 'trend ' : ''}${g === currentGroup ? 'active' : ''}" onclick="setGroupIdx(${i})">${g === TREND ? '🔥 ' : ''}${g}<span class="cat-count">${gc[g]}</span></button>`;
             });
             filterContainer.innerHTML = html;
             // الأقسام الفرعية للمجموعة المختارة
             subNames = [];
             if (currentGroup !== 'الكل') {
                 const sc = {};
-                all.filter(p => prodGroup(p) === currentGroup).forEach(p => { sc[p.category] = (sc[p.category] || 0) + 1; });
+                all.filter(p => inGroup(p, currentGroup)).forEach(p => { sc[p.category] = (sc[p.category] || 0) + 1; });
                 const allSubs = Object.keys(sc).sort((x, y) => sc[y] - sc[x]);
                 subNames = allSubs.filter(c => sc[c] >= MIN_SUB);
                 smallSet = new Set(allSubs.filter(c => sc[c] < MIN_SUB));
@@ -1972,7 +1981,7 @@
             const sortVal = sortSelect ? sortSelect.value : 'default';
 
             let result = allProducts().filter(p => {
-                const matchesCat = (currentGroup === 'الكل' || prodGroup(p) === currentGroup) && (currentCategory === 'الكل' || (currentCategory === '__other__' ? smallSet.has(p.category) : p.category === currentCategory));
+                const matchesCat = inGroup(p, currentGroup) && (currentCategory === 'الكل' || (currentCategory === '__other__' ? smallSet.has(p.category) : p.category === currentCategory));
                 const matchesSearch = !searchTokens.length || (() => { const t = searchText(p); return searchTokens.every(w => t.includes(w)); })();
                 return matchesCat && matchesSearch;
             });
