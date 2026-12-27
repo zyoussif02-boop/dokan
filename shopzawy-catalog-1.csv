@@ -68,7 +68,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 0168c188-c690-49a4-bed0-cf0a716c4d1d,Boys Sleeveless Performance T-Shirt Black & green Sporty Top,تي شيرت رياضي بدون أكمام للأولاد - أسود وأخضر,AJ-BOYS-SLEEVELESS-PERFORMANCE-T-SHIRT-BLACK,318.00,Anja sports,Boys Activewear
 0169528e-8dc3-4057-af1b-5dcad912810d,Jutyum USB Rechargeable Electric Milk Frother Whisk,خفاقة حليب كهربائية Jutyum قابلة للشحن عبر USB,B0C4T4WBVW,350.00,Generic,"Coffee, Tea & Espresso"
 0175b4b5-8541-42c4-b58d-40ba135c6bd0,Cozy taj buff,كوزي تاج باف,587230,910.00,Generic,Bean Bags
-017ecda7-a2c9-448a-8a5b-c86a039dcdc8,TAURUS MIXING CHEF,خلاط ومُحضّر طعام توروس Mixing Chef,MF-8414234135162,9980.00,Generic,Mixer
+017ecda7-a2c9-448a-8a5b-c86a039dcdc8,TAURUS MIXING CHEF,خلاط ومُحضّر طعام توروس Mixing Chef,mf-8414234135162,9980.00,Generic,Mixer
 017ecdd4-e2ed-4702-83d2-49bc8dc2628c,OMEGA SEAMASTER DIVER 300M Black - Master Copy,ساعة أوميغا سيماستر دايفر 300M لون أسود - ماستر كوبي,FA2283893833,5500.00,Generic,Watches Men
 01847a97-8075-4c44-b9d6-e6b10c9a9934,Mugwort Pore Clarifying Wash-Off Pack 100ml,ماسك الميرمية البرية لتنقية المسام يُغسل بالماء 100 مل,BR592ST22Q8KFNAFAMZ,1280.00,Generic,Masks
 0184ec65-0642-4d3e-8ac8-9abc5207d197,Lattafa Hayaati Florence Eau de Parfum 100ml,لطافة عطر حياتي فلورنسا أو دو بارفان 100 مل,LA924PF21IE3FNAFAMZ,880.00,Lattafa,Fragrance Unisex
@@ -120,6 +120,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 0268dff3-1431-4d8f-83b0-d0b830f02c0d,Maximo Shoes- Havana,حذاء ماكسيمو ــ هافانا,MAXIMO HAVANA-3,2150.00,Leazus,Mens shoes
 026a4890-1120-401e-8afa-9a45d91d6071,"400ml Insulated Travel Coffee Mug – 304 Stainless Steel, Black",مج سفر معزول 400 مل – ستانلس ستيل 304، أسود,B0BPSVD852,299.00,Generic,Thermo Flasks
 026b2a67-9816-4f64-b778-7e0ab78f5bd2,25.5cm Wireless Mini Ceiling Fan with LED Light & Remote,مروحة سقف صغيرة لاسلكية 25.5 سم مع إضاءة LED وجهاز تحكم,B0FKZ3LY13,650.00,Generic,Fans
+026fe6c5-44b1-4714-afbc-8920bb932960,Purederm Deep Purifying Black O2 Bubble Charcoal Mask,ماسك الفقاعات الأسود المنقي بعمق بالفحم من بيور ديرم,BR698ST2MMWYLNAFAMZ,190.00,Purederm,Masks
 02716032-29c3-4533-ac98-d2babc104174,Guess Watch For Women W1008L2 - Original,ساعة جيس للنساء W1008L2 - أوريجينال,W1008L2,4900.00,Generic,Watches Women
 027162eb-5c31-4f3a-90be-709fbe3c0327,RX-399 Portable Bluetooth 5.3 Radio FM AM SW USB TF TWS,راديو RX-399 محمول بلوتوث 5.3 FM AM SW USB TF TWS,Z23ABB4D0275C9B3BCB96Z,549.00,Generic,Radio
 027e33c1-4da8-4272-b2d2-d051aa15d339,Long wavy wig black color natural stylish wigs for women.,باروكة طويلة مموجة باللون الأسود للنساء – بمظهر طبيعي أنيق وعصري.,B0GTJ28X6T,640.00,Generic,"Hair Extensions, Wigs & Accessories"
@@ -179,7 +180,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 0391ad9f-8705-4709-977c-d7414c7db38b,"Womens shoulder bag, crossbody bag and wallet",حقيبة كتف نسائيه وكروس ومحفظه,hb-ge810fc382vronafamz,499.00,Generic,Bags & Wallets
 039486f3-2afd-442d-a659-7b2e636e88b9,Guess Muse women's Watch W1008L1 -Original,ساعة جيس ميوز النسائية W1008L1 - أوريجينال,W1008L1,4900.00,Generic,Watches Women
 0399fb5f-e95d-4c90-bfd8-c0f0d30e472c,Zanussi Perla Max Front Load Washing Machine 8kg ZWF8240SS5,غسالة زانوسي Perla Max تحميل أمامي 8 كجم ZWF8240SS5,460010138,21471.00,Zanussi,Washers
-039dc8e9-45cb-4d26-ba16-264e04aa5987,The Body Shop British Rose Treats Gift Set,مجموعة هدايا الورد البريطاني من ذا بودي شوب,TH660ST284B85NAFAMZ,1420.00,The Body Shop,Womens Body Moisturizers
+039dc8e9-45cb-4d26-ba16-264e04aa5987,The Body Shop British Rose Treats Gift Set,مجموعة هدايا الورد البريطاني من ذا بودي شوب,TH660ST284B85NAFAMZ,1390.00,The Body Shop,Womens Body Moisturizers
 03a72590-dc2c-4ab2-a407-2dab32c58775,2-in-1 Ceramic Soap Dispenser Set with Soap Holder (Black),طقم موزع صابون سيراميك 2 في 1 مع حامل صابون – أسود,B0GS9WHT1M,399.00,Generic,Bathroom Accessories
 03a73ecb-19e2-4f6d-943e-e70521de3fd5,Fascinating Triple Metal Woggle Scout Brown,حلقة منديل كشافة معدنية ثلاثية مميزة – بني,B0D8LKCPGW,150.00,Generic,Camping and Hiking
 03abbb95-561b-4a7d-aa99-1075684e575f,Modern Living Room Table,طاولة غرفة المعيشة الحديثة,JP-GE810FD219G05NAFAMZ,1650.00,Generic,TABLES
@@ -193,7 +194,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 03e25c25-9cbb-4305-b5d5-c73f92334cfb,Golon RX-740D 4-Band Bluetooth Radio Speaker with Disco Lights,راديو وسبيكر جولون RX-740D بـ4 موجات وإضاءة ديسكو,Z52EEA258A3FA006169DEZ,939.00,Generic,Radio
 03e6b3a2-1150-4ff6-abbc-ae1ce049fd72,Cotton Top and Shorts Sleepwear Set,طقم بيجامة نوم توب و شورت قطن,1290MAROON3X,443.00,Generic,"Nightwear, Lingerie & Underwear"
 03edb4e5-0da0-47ff-9b4d-204ffc538471,BAMM Tote Bag With Two Adjustable Shoulder Straps,حقيبة BAMM مع حزامين كتف قابلين للتعديل,BAM-8017-BL12,299.00,Bamm Group,Bags & Wallets
-03ef63e3-5d32-4c26-9508-80e99f469e57,Ce-tua Orange Nose Pore Strips 3 Strips,سيتوا شرائح تنظيف مسام الأنف بنكهة البرتقال 3 قطع,CE914ST2BVN4RNAFAMZ,160.00,Ce-tua,Face
+03ef63e3-5d32-4c26-9508-80e99f469e57,Ce-tua Orange Nose Pore Strips 3 Strips,سيتوا شرائح تنظيف مسام الأنف بنكهة البرتقال 3 قطع,CE914ST2BVN4RNAFAMZ,108.00,Ce-tua,Face
 03f0293f-3390-4840-ad56-74724c193fb4,Seamless Technology Women's Long Fingerless Arm Sleeves - 2 Pieces,عدد 2 معصم ذراع حريمي طويل بدون خياطة بتقنية Seamless Technology,GE810FC1YN31BNAFAMZ,119.00,Generic,Gloves & Socks
 03f13e07-6f5a-401d-9306-25a0d5dc69a6,IBRAQ Dominican Tobacco Eau De Perfume 20ml,عطر IBRAQ دومينيكان توباكو أو دو برفان 20 مل,IB520PF2VHYG3NAFAMZ,630.00,IBRAQ,Fragrance Men
 03fd433c-4a22-4de5-aaa1-ab35af826896,Ombre golden brown long straight lace front wig – natural looking wig for women.,باروكة طويلة مستقيمة بتصميم أومبري باللون البني الذهبي مع مقدمة دانتيل – باروكة ,B0GTS272QJ,2850.00,Generic,"Hair Extensions, Wigs & Accessories"
@@ -212,7 +213,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 04507c7b-37d9-47ef-a0a4-a0e9e268612b,Fitted Velvet Bed Sheet Set 3-Piece ,طقم ملاية سرير قطيفة باستيك 3 قطع,GE810BN0CFDHDNAFAMZ,590.00,Generic,Mattresses and Bed Sheets
 04516033-b81c-4a7f-a6df-33522be517d9,Michael Kors Watch For Women MK6119,ساعة مايكل كورس نسائية MK6119 أوريجينال,"5,500.00",4900.00,Generic,Watches Women
 04521075-596b-47fb-a6b1-5760d41861d4,Full Face Mask Head and Neck Cover for Outdoor / Sports / Cycling,قناع كامل للوجه وغطاء للرأس والرقبة للاستخدام في الهواء الطلق / الرياضة / ركوب ا,KZ-B07PMF53VQ,204.00,Generic,Hats & Masks
-04521680-adc5-43b6-b59f-a74eae9721dd,LEBELAGE Dr. Hyaluronic Cure Cream 70ml,كريم دكتور هيالورونيك كيور من ليبلاج 70 مل,LE972ST2KXSEVNAFAMZ,515.00,LEBELAGE,Moisturizers
+04521680-adc5-43b6-b59f-a74eae9721dd,LEBELAGE Dr. Hyaluronic Cure Cream 70ml,كريم دكتور هيالورونيك كيور من ليبلاج 70 مل,LE972ST2KXSEVNAFAMZ,485.00,LEBELAGE,Moisturizers
 04552ce3-fd69-413e-beab-d792f2a42112,NPP 12V 12Ah AGM Rechargeable Battery,بطارية NPP قابلة لإعادة الشحن AGM ‏12 فولت 12 أمبير,ECO-Z13B774DA32808B6DCE0AZ,3200.00,Generic,Supplies Electrical
 046279a8-70b5-476b-b1c2-9a4bd1b634b5,"AMLGG Skin Scrubber, Blackhead Remover Tool with Rechargeable Base, LCD Display,",أداة تنظيف البشرة AMLGG، أداة إزالة الرؤوس السوداء مع قاعدة قابلة لإعادة الشحن،,EC-B0C2Z1DYTT,1325.00,Generic,Powered Facial Cleansing Brushes & Devices
 04630c93-809f-4486-9703-79af2d730577,2-in-1 Rechargeable Electric Mosquito Swatter with USB Base & Purple Light,مضرب ناموس كهربائي 2 في 1 قابل للشحن USB بقاعدة وإضاءة بنفسجية,ZFEF194838F9433250041Z,344.00,Generic,Tools & Home Improvement
@@ -245,7 +246,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 04e51750-884f-43b5-999e-c3497529515d,Medicube Deep Lifting Peptide Eye Cream 30ml,كريم العين ميديكوب ببتيدات لشد البشرة 30 مل,ME749ST21163PNAFAMZ,1150.00,Medicube,Eyes care
 04f57502-72b7-4d0b-a130-9a2f15ca918b,Guess Watch For Men GW0488G1,ساعة جيس رجالي موديل GW0488G1,HP567893479,4900.00,Generic,Watches Men
 04fcf07a-b2dc-42fe-bb68-ce3db2d543a9,Rimmel Scandal Eyes Waterproof Kohl Kajal 005 Nude,ريميل سكاندل آيز كحل كحل مقاوم للماء 005 – نود,ZAWY-9428-V2,176.00,RIMMEL LONDON,Eyeliner
-04fdcf12-8a96-4983-bff9-aa49bfc92f5f,Enchanteur romantic perfumed talc 225g,بودرة التلك العطرية الرومانسية من إنشانتور 225 غرام,BR-EN204ST1Q79F4NAFAMZ,425.00,Enchanteur,Women Deodorants & Antiperspirant
+04fdcf12-8a96-4983-bff9-aa49bfc92f5f,Enchanteur romantic perfumed talc 225g,بودرة التلك العطرية الرومانسية من إنشانتور 225 غرام,BR-EN204ST1Q79F4NAFAMZ,395.00,Enchanteur,Women Deodorants & Antiperspirant
 05009376-5b6d-40ef-89c0-ef5f57f0f066,"Professional swimming goggles for fitness, with anti-fog, leakage, and UV ",نظارات سباحة احترافية للياقة البدنية مزودة بحماية من الضباب والتسرب ,B0D9QRWGPP,419.00,Generic,Swimming & Diving
 0501ac51-1953-4551-bb3d-c04f35767548,Golden Kanaka Set,مجموعة كاناكا الذهبية,3-26-9-4691,810.00,Home pro,Tableware
 0507cce0-a84b-45e0-ab5c-d5039fcdb941,Gliss HAIR REPAIR ULTIMATE SHAMPOO - 400ml,Gliss شامبو جليس ألتيميت ريبير بالكيراتين السائل وسيروم اللؤلؤ لاصلاح الشعر الجا,FS-GL854ST33BIYHNAFAMZ,280.00,Gliss,Women Shampoo & Conditioner
@@ -270,7 +271,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 05613009-55a9-4728-856e-ded739f1c3e0,56-Compartment Transparent Plastic Storage Box,علبة تخزين بلاستيكية شفافة بـ56 خانة قابلة للفصل,Z1CE4951A88E071CD9D0BZ,136.00,Generic,Womens Jewelry
 056dfe45-4696-487e-9c0b-e1225367d563,Watch Tommy Hilfiger Whitney 1782124 - Original,ساعة تومي هيلفيغر ويتني 1782124 أوريجينال,1782124,3900.00,Tommy Hilfiger,Watches Women
 056e2129-86a9-428b-abf6-0df257dbd8c1,Bath & Body Works Rose & Vanilla Hand Cream 29ml,كريم اليد بالورد والفانيليا من باث آند بودي ووركس 29 مل,BA116ST2ARK2RNAFAMZ,410.00,Bath and Body Works,"Hand Sanitizer , Wash & care"
-05758386-dae6-4140-b520-1758a07fe5bc,Bath & Body Works Winter Candy Apple Shower Gel 295ml,جل الاستحمام وينتر كاندي أبل من باث آند بودي وركس 295 مل,BA116ST2W49LZNAFAMZ,670.00,Bath and Body Works,Womens Body Wash & Soaps
+05758386-dae6-4140-b520-1758a07fe5bc,Bath & Body Works Winter Candy Apple Shower Gel 295ml,جل الاستحمام وينتر كاندي أبل من باث آند بودي وركس 295 مل,BA116ST2W49LZNAFAMZ,690.00,Bath and Body Works,Womens Body Wash & Soaps
 0579e14d-50cd-4623-bf18-3a26a0664198, Floral Ceramic Mug with Elegant Design, مج خزف بتصميم الزهور الأنيق وألوان مبهجة,FLORAL-CE-1-7067,170.00,Generic,Mugs
 057a7f45-30a4-4e90-a254-e3b8d65be5d9,Ultracell UXL 12V 9Ah Rechargeable Battery,بطارية Ultracell UXL قابلة لإعادة الشحن 12 فولت 9 أمبير,ECO-ZABFF8EF08D7878D02096Z,2000.00,Generic,Supplies Electrical
 05913456-d719-4831-ad2e-201319844ec2,Clip-In Bangs Hairpiece JW252 #4,غرة شعر كليب إن مع خصل جانبية - موديل JW252 (#4),B0GSL39JG5,195.00,Generic,"Hair Extensions, Wigs & Accessories"
@@ -376,7 +377,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 076e7c5f-717f-4fa6-bd56-be2b502f4f4f,Carroten Intense Tan Tanning Oil Spray with Coconut Fragrance 200ml,زيت التسمير كاروتين إنتنس تان برائحة جوز الهند 200 مل,CA691ST38CA4BNAFAMZ,640.00,Carroten,Sunscreen
 076eded7-52d1-4692-b2f9-327c95d233ef,Retractable Wall-Mounted Stainless Steel Clothesline 12-Cord ,منشر غسيل حائطي قابل للسحب من الستانلس ستيل – 12 حبل,JP-GE810FD1HK2QQNAFAMZ,1200.00,Generic,Storage & Organization
 077a1d0b-21f7-423c-8ba8-eeaf19cf25fe,Ceramic Coffee & Tea Mug with Red Hearts and Black Swirly Lines,مج سيراميك للقهوة والشاي بقلوب حمراء وخطوط سوداء مموجة,z65c497b4ea59b18f9190z,119.00,Bariq homes,Mugs
-077a4e51-a1fb-4e52-a7c7-76ae0521f515,Pink Sparkle Berry Body Mist 250ml,بخاخ الجسم سباركلي بيري 250 مل,BR-PI399PF31ZJM3NAFAMZ,920.00,Pink,Womens Body Sprays & Mists
+077a4e51-a1fb-4e52-a7c7-76ae0521f515,Pink Sparkle Berry Body Mist 250ml,بخاخ الجسم سباركلي بيري 250 مل,BR-PI399PF31ZJM3NAFAMZ,840.00,Pink,Womens Body Sprays & Mists
 07826bd2-daee-4c17-ac5f-2c06ad1910ee,Motorcycle Bicycle Face Mask Thermal Fleece Balaclava Hood Swat Ski Bike Wind Wi,قناع وجه للدراجة النارية والدراجة مصنوع من الصوف الحراري وغطاء رأس واقٍ من الريا,KZ-B08YNLM3K1,205.00,Generic,Hats & Masks
 07837249-ae05-46f2-b754-3cda75afaf89,Oval LED applique code427,تطبيق LED بيضاوي الرمز 427,JO-427,1125.00,Joky Lights,Lighting
 07843d39-e193-471e-977b-d7684523b65c,Bath & Body Works Vanilla Buttercream Hand Cream 29ml,كريم اليدين فانيلا باتركريم من باث آند بودي ووركس 29 مل,BA116ST2MUUG3NAFAMZ,400.00,Bath and Body Works,"Hand Sanitizer , Wash & care"
@@ -425,7 +426,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 085e2008-33fe-47c6-ae0e-bc98d76cf3a9,Dr Elvish Velvet Body Butter with Strawberry Cheesecake 200g,زبدة الجسم المخملية دكتور إلفيش برائحة كعكة الجبن بالفراولة 200 جرام,BR669ST2QT3L7NAFAMZ,350.00,Dr Elvish,Womens Body Moisturizers
 085e4f56-5086-42d2-91ee-103db258cb87,Sports Water Bottle 600 ml with Secure Lock Lid – Multicolor,زجاجة مياه رياضية 600 مل بغطاء محكم وقفل أمان – متعدد الألوان,B0FHN921VH,188.00,Generic,Exercise & Fitness Accessories
 086008fe-d9a7-4bd8-af0a-0999017c1f0c,Original Hugo Boss Men Watch Candor 1514076,ساعة هوجو بوس رجالي كاندور 1514076 - أصلية,1514076,5500.00,HUGO BOSS,Watches Men
-0863dc23-b431-4e18-bba7-8f7f685cd9ce,Numbuzin No.9 NAD+ Collagen Under Eye Patches 5 Pairs,لصقات تحت العين بالكولاجين وNAD+ من نامبوزين رقم 9، 5 أزواج,NU670ST35ND5JNAFAMZ,940.00,Numbuzin,Eyes care
+0863dc23-b431-4e18-bba7-8f7f685cd9ce,Numbuzin No.9 NAD+ Collagen Under Eye Patches 5 Pairs,لصقات تحت العين بالكولاجين وNAD+ من نامبوزين رقم 9، 5 أزواج,NU670ST35ND5JNAFAMZ,910.00,Numbuzin,Eyes care
 086ffd14-09c2-4efd-aab0-977c6b7a1ce7,Referee Tactical Whistle with Loud & Clear Sound – Multicolor,صافرة حكم تكتيكية بصوت قوي وواضح – متعدد الألوان,B0GMS1R6DM,149.00,Generic,Sports & Accessories
 087017e5-b988-4933-80e4-a03d13573312,Kolagra SunScreen Dry Touch Gel Cream SPF50 50ML,كريم واقي الشمس كولاجرا جل جاف SPF50 50 مل,FS-KO681ST36EBTWNAFAMZ,240.00,Generic,Sunscreen
 0877cb0c-3256-4113-bee1-acf0820c3cee,Rolex Date Just,ساعة رولكس دايت جست – أوريجينال,DSI9202837,4100.00,Generic,Watches Women
@@ -447,7 +448,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 08c009a8-e639-450f-9942-3008a7fcd561,DILLARDS Heat Resistant Bangs Light Brown,غرة شعر حرارية من DILLARDS – بني فاتح,B0FXBPYLDP,195.00,Generic,"Hair Extensions, Wigs & Accessories"
 08c64d08-380d-43f4-bec6-adc511be1b6f,"Bareeq Homes Ceramic Coffee Cup and Saucer Set, Roses and Hearts, Pink Handle",بريق هومز طقم كوب قهوة سيراميك مع طبق بتصميم ورود وقلوب ومقبض وردي أبيض ووردي,z4dcebeaea0dcb214c98fz,399.00,Bariq homes,Cup
 08cd52fc-e123-4398-bba6-07bd20257bdc,Hair Extension Deep Brown Curly Seamless Long curly Hair Accessory For Women,ملحقات شعر طويل مجعد بني غامق بدون خياطة للنساء,WS-B091CGP2SC,245.00,Generic,"Hair Extensions, Wigs & Accessories"
-08d97cf2-1cf8-4b2e-b010-27b689d2c897,Dr Elvish Urea & Macadamia Body Lotion 250ml,لوشن الجسم باليوريا والمكاديميا من دكتور إلفيش 250 مل,BR669ST2PT42BNAFAMZ,320.00,Dr Elvish,Women Lotions
+08d97cf2-1cf8-4b2e-b010-27b689d2c897,Dr Elvish Urea & Macadamia Body Lotion 250ml,لوشن الجسم باليوريا والمكاديميا من دكتور إلفيش 250 مل,BR669ST2PT42BNAFAMZ,290.00,Dr Elvish,Women Lotions
 08da47ca-9c9e-410e-a303-f4d558757f83,Womens Fur Robe,روب فرو نسائى,B0CQHW6D45,843.00,Generic,Robes
 08de5a1d-da4c-4567-96de-8744e35cba73,Kids Teddy Bear LED Desk Lamp with USB Charging,أباجورة مكتب أطفال بتصميم دبدوب وإضاءة LED وشحن USB,kids-teddy-1-0434,200.00,Generic,Lighting
 08e4116c-f7d2-4b41-b839-ebad891aaf5f,WILLOWGIFTS CR7 Mug - Novelty Football Soccer Footie Footy Portugal Sportsman Sp,كوب CR7 من ويلو جيفتس - كرة القدم الجديدة لكرة فوتي البرتغال الرياضي كأس العالم,EG-B0BRL7SJ4R,265.00,Generic,Mugs
@@ -560,7 +561,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 0b1dceeb-1347-4ca6-8a11-9c05e05f6609,Large Ergonomic Back Support Cushion for Chairs,مسند ظهر طبي كبير للكراسي لدعم العمود الفقري,large-ergo-1-4717,175.00,Generic,Chairs
 0b21a5f8-be44-4e68-a51f-50f91b731301,Long wavy wig dark wine red wig natural fashion wigs for women.,باروكة طويلة مموجة باللون الأحمر النبيذي الداكن – باروكة طبيعية أنيقة للنساء.,B0GTG9MDSG,875.00,Generic,"Hair Extensions, Wigs & Accessories"
 0b246e99-0483-4e66-8bc0-bd3bdf2a6cf2,White Polo T Shirt 0140-GR,تيشيرت بولو أبيض رقم 0140-GR,AJ-GENERAL-T-SHIRT-0140-GR,400.00,Anja sports,Girls Activewear
-0b288442-16a7-42e5-890d-6c715a53af12,Afnan Supremacy Collector's Edition Eau de Parfum 100ml,أفنان سوبريماسي كوليكتورز إديشن أو دو بارفان 100 مل,AF930PF2L0GSLNAFAMZ,3214.00,Afnan,Fragrance Men
+0b288442-16a7-42e5-890d-6c715a53af12,Afnan Supremacy Collector's Edition Eau de Parfum 100ml,أفنان سوبريماسي كوليكتورز إديشن أو دو بارفان 100 مل,AF930PF2L0GSLNAFAMZ,3450.00,Afnan,Fragrance Men
 0b29b135-3af6-42bc-abb5-c743f0758fe2, Foldable Silicone Bucket with Handle – 17 L, جردل سيليكون قابل للطي بمقبض – 17 لتر,FOLDABLE--1-1962,225.00,Generic,Mops & Buckets
 0b2b10b9-0219-47f6-abbb-f6ddcbb6c382,Nickel weight 20kg - Complete training set made of silver-plated aluminum,وزن وزن نيكل 20 كجم  طقم تدريب كامل من الألومنيوم المطلي الفضي، وزن قابل للتعديل,Z5ABEA81EC48D11D9D8A2Z,4675.00,Generic,Exercise & Fitness Accessories
 0b30096e-1de8-459e-82e0-53fa5a7abb93,Crystal Tissue Box Made Of Plated Metal And Crystal,علبة مناديل كريستالية مصنوعة من المعدن المطلي والكريستال,NS-GE810FD1B0D4WNAFAMZ,450.00,Generic,Home decor Others
@@ -648,7 +649,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 0cdde725-ee6c-4a3b-9dfe-5650398f516e,Conkoo Digital Kitchen Scale 3000g/0.1g Precision with Tare,ميزان مطبخ رقمي Conkoo بدقة 0.1 جم وسعة 3000 جم مع خاصية التصفير,B09M2QH583,424.00,Generic,Kitchen Measuring Tools & Scales
 0ce1573a-1861-462b-bf5f-b949d1ad79d2,Michael Kors Watch For Men MK8412,ساعة مايكل كورس رجالي MK8412,MK8412,5500.00,Generic,Watches Men
 0ce20dd2-3ca9-4445-955a-52360d4c8f27,IBRAQ Musk Abaq Pomegranate Eau de Parfum 75ml,عطر إبراق مسك عبق الرمان أو دو بارفان 75 مل,IB520PF2IO6U3NAFAMZ,1410.00,IBRAQ,Fragrance Unisex
-0cec792f-8bf8-4c30-8875-d85b429dfac0,Medicube collagen night wrapping mask 75ml,قناع ميديكوب ليلية بالكولاجين 75 مل,BR-ME749ST22QGK7NAFAMZ,1050.00,Medicube,Masks
+0cec792f-8bf8-4c30-8875-d85b429dfac0,Medicube collagen night wrapping mask 75ml,قناع ميديكوب ليلية بالكولاجين 75 مل,BR-ME749ST22QGK7NAFAMZ,1015.00,Medicube,Masks
 0cfca531-a403-4078-abe4-edf5ac711b2e,Guess Watch For men Original,ساعة جيس رجالي - أصلية,LC93846480,4900.00,Generic,Watches Men
 0d03db7e-142c-42fe-9164-a74f753052f0,"Olympic weightlifting tools, 2-inch sports fasteners - weightlifting - locking ",أدوات رفع الأثقال الأولمبية، أدوات تثبيت الألعاب الرياضية مقاس 2 بوصة ,ZC53575C973D06C566DA8Z,655.50,Generic,Exercise & Fitness Accessories
 0d064b73-64ad-42e6-a6ae-1b3598872560,Orange Long Sleeve Sports T-Shirt,تي شيرت رياضي برتقالي بأكمام طويلة,AJ-T-SHIRT-0191-GR-4,400.00,Anja sports,Girls Activewear
@@ -682,7 +683,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 0d96e54b-a292-4a00-a575-bd463935dc88,Starville Anti-bacterial Tea Tree Oil Face Wash - 200ml -set 2pcs,غسول وجه ستارفيل المضاد للبكتيريا بزيت شجرة الشاي - 200 مل - مجموعة من قطعتين,GH-ST727ST0FE0H8NAFAMZ,299.25,StarVille,Cleansers
 0d9ab132-9698-4a97-ae3b-882fc2e02557,Professional Adjustable Skipping Rope with Counter – Multicolor,حبل نط رياضي قابل للتعديل مع عداد – متعدد الألوان,B0DNV1M98Q,89.00,Generic,Exercise & Fitness Accessories
 0daa0676-df49-45b2-b403-42d93182e841,Golden LED applique - code 354,زينة LED ذهبية - الرمز 354,JO-354,1240.00,Joky Lights,Lighting
-0daa89dd-53a5-430e-a9da-b056e571db04,Grace Aloe Peeling Gel 100ml,جل تقشير البشرة بالألوفيرا من جريس 100 مل,GR939ST1PF877NAFAMZ,320.00,Grace Day,Face
+0daa89dd-53a5-430e-a9da-b056e571db04,Grace Aloe Peeling Gel 100ml,جل تقشير البشرة بالألوفيرا من جريس 100 مل,GR939ST1PF877NAFAMZ,290.00,Grace Day,Face
 0dbf4265-d5c8-4e33-8a11-9ab3a6f07bf3,Rotating Spice Jar Set with Stand 15-Piece ,طقم توابل 15 قطعة مع حامل دوار,JP-GE810HA2Q3PZ7NAFAMZ,799.00,Generic,Food Containers
 0dc17823-cba5-4fc2-a8d3-59a393c2e342,"Hilixon Physio Tape, 5.0cm/5m, Orange",شريط علاج طبيعي Hilixon، 5 سم × 5 متر – برتقالي,B0F5X2XHY7,199.00,Generic,Exercise & Fitness Accessories
 0dc52f28-f0a5-40fc-bfb9-1dab7e06a6c4,Mini Laser Projector Party Stage Light with Tripod,بروجكتور ليزر حفلات صغير مع حامل ثلاثي,B0BCWX11PN,699.00,Generic,Lighting
@@ -975,7 +976,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 12a01e92-84df-4b0b-9a46-e30e28c03d63,BAMM Beige Tote Bag With Two Adjustable Shoulder Straps,حقيبة توت بيج من بام مع حزامين كتف قابلين للتعديل,BAM-8017-9,305.00,Bamm Group,Bags & Wallets
 12a372a5-3f32-4c21-87a5-e4d1dcb29e05,L'Oreal Paris Casting Crème Gloss 810 Ash Blonde Hair Dye,لوريال باريس كاستينغ كريم جلوس 810 أشقر رمادي صبغة شعر,WE-LO469HB10BJL1NAFAMZ,489.00,L'OREAL PARIS,Hair Color
 12a393a8-0623-4d2b-9fc4-3eaa9ab46f9a,Emporio Armani Men's Watch - AR11556 - Orignal,ساعة إمبوريو أرماني رجالي AR11556 - أوريجينال,AR11556,5500.00,Emporio Armani,Watches Men
-12ac5695-f402-4f6d-83a4-e2a5779d490c,Bless Secret Passion Shower Gel 500ml,جل استحمام بليس سيكريت باشن 500 مل,BL787ST2UONNVNAFAMZ,170.00,Bless,Womens Body Wash & Soaps
+12ac5695-f402-4f6d-83a4-e2a5779d490c,Bless Secret Passion Shower Gel 500ml,جل استحمام بليس سيكريت باشن 500 مل,BL787ST2UONNVNAFAMZ,140.00,Bless,Womens Body Wash & Soaps
 12af7158-c1da-4639-a77b-02accaddec73,"Boys Black Basketball T-Shirt Comfortable, Long-Sleeve Design",تيشيرت كرة سلة أسود بأكمام طويلة للأولاد لبس احترافي للتدريب في الطقس البارد,AJ-BASKETBALL-T-SHIRT-0010-BR-2,400.00,Anja sports,Boys Activewear
 12bf0e85-7dc1-4a85-a12f-08373adfb4c4,Car Cleaning Brush- Black,فرشاة تنظيف السيارة - سوداء,TM-GE810OT1E8NQ9NAFAMZ,249.00,Generic,Car Care & Accessories
 12bf7645-8c10-4ef0-a0c3-3ff3811405db,Quechua Camping Lamp,مصباح تخييم Quechua,B098V1FHB1,650.00,Generic,Camping and Hiking
@@ -1125,14 +1126,14 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 15b0f204-3177-4954-bfc1-b9f76622a244,"5 Levels Fabric Resistance Band Set - Elastic Training Bands for Fitness, Yoga",مجموعة أربطة مقاومة قماشية من 5 مستويات - أربطة تدريب مرنة للياقة البدنية ,B0GDW8L8Z4,369.00,Generic,Exercise & Fitness Accessories
 15b233ad-07da-47bd-95df-8396625c4bd1,Modern Desk Lamp - Black,مصباح مكتب عصري - أسود,B098TVJVDF,650.00,Generic,Lighting
 15b2cf61-ad70-48f6-b86d-ec53593cee15,Ji Long Jilong Sunclup Children's Inflatable Pool – Size 76 x 25 cm – No:10086-1,حمام سباحة أطفال قابل للنفخ من جي لونغ صن كلوب – مقاس 76 × 25 سم – رقم: 10086-1,JI708TG1CDXO5NAFAMZ,345.00,Generic,Boating & Water Sports
-15b302b6-f2f4-4f6c-9055-5ce3a05c4011,Lattafa khaltaat al arabia royal blends eau de perfume 100ml,لطافة خلطة العربية رويال بليندز او دي بارفان 100 مل,BR-LA924PF2Z4ZXJNAFAMZ,780.00,Lattafa,Fragrance Unisex
+15b302b6-f2f4-4f6c-9055-5ce3a05c4011,Lattafa khaltaat al arabia royal blends eau de perfume 100ml,لطافة خلطة العربية رويال بليندز او دي بارفان 100 مل,BR-LA924PF2Z4ZXJNAFAMZ,750.00,Lattafa,Fragrance Unisex
 15beb8a8-a5a8-4216-b3cb-30a36dad56ed,Stainless Steel Electric Kettle Capacity 1.5L,غلاية مياه كهربائية من الستانلس ستيل بسعة 1.5 لتر,NS-GE810HA0NQ2LENAFAMZ,450.00,Generic,Kettles
 15c9dfda-963b-412c-aabd-191a9576d7f3,Double-Wall Stainless Steel Vacuum Thermos Flask with Cups - 500 ML,ترمس حراري مزدوج الجدار من الفولاذ المقاوم للصدأ مع أكواب - 500 مل,JP-GE810HA32ROF4NAFAMZ,269.00,Generic,Thermo Flasks
 15d60fa6-cbb2-4ead-8c5e-1378a8e0039d,"Girls White Basketball T-Shirt Comfortable, Sleeveless Design",تيشيرت كرة سلة أبيض للبنات تصميم مريح بدون أكمام,AJ-BASKETBALL-T-SHIRT-0021-GR,350.00,Anja sports,Girls Activewear
 15d7f87b-519f-4913-83f7-08a3925e6b3b,Guess Watch For men Original,ساعة جيس رجالي - أصلية,UO988146,4900.00,Generic,Watches Men
 15e28500-f9e4-479b-99a4-ce55e0aeb9b0,BLACKBRO WASHED TOP,بلوزة مغسولة باللون الأسود,EGY-BLACK-BRO-WASHED-TOP,299.00,Kava,"T-shirts, Tops & Blouses"
 15eb434f-0e94-4a4a-8213-4f309493fc87,DILLARDS Short Straight Bob Wig Black Women,باروكة شعر نسائي قصير مفرود بوب من DILLARDS – أسود,B0FXBPYLDR,580.00,Generic,"Hair Extensions, Wigs & Accessories"
-15ec5536-fb68-4afd-a63d-8b30c984cba5,"Balea Q10 Anti-wrinkle Eye Cream, 15 Ml",كريم العين المضاد للتجاعيد باليا Q10 15 مل,BR-BA683ST0J5SNMNAFAMZ,415.00,Balea,Eyes care
+15ec5536-fb68-4afd-a63d-8b30c984cba5,"Balea Q10 Anti-wrinkle Eye Cream, 15 Ml",كريم العين المضاد للتجاعيد باليا Q10 15 مل,BR-BA683ST0J5SNMNAFAMZ,385.00,Balea,Eyes care
 15fb39dd-9801-426e-a684-3e03bb52e82b,Ceramic Fry Pan - 26 Cm,مقلاة سيراميك - 26 سم,NS-GE810HA1D7GIPNAFAMZ,620.00,Generic,Pans
 1601979f-07b6-48a9-bf6c-6b5abcc0dccb,BAMM Beige Tote Bag With Two Adjustable Shoulder Straps,حقيبة توت بيج من بام مع حزامين كتف قابلين للتعديل,BAM-8017-27,370.00,Bamm Group,Bags & Wallets
 1605953a-ed8f-4f8d-94f0-9eabb0c96e35,AAone Chicken scissors China,ايه ايه وان مقص دجاج,SMB-8126743210017,113.85,AAone,Kitchen Gadgets
@@ -1141,7 +1142,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 160d7b4d-8616-479e-bee8-7ec6115bfa21,Digital Glass Weight Scale – 180 kg,ميزان وزن رقمي زجاجي – 180 كجم,B08YNH9K9D,499.00,Generic,Weight Scale
 160e6aef-d049-4165-ba57-b3f535a76384,Lattafa Pride Art Of Arabia II - Unisex - EDP - 100ml,لطافة برايد آرت أوف أرابيا 2 – عطر للجنسين – 100 مل,ZAWY-8714,1480.00,Lattafa,Fragrance Unisex
 1614c767-11e7-4041-85ee-79bc002b6d79,Faster intensive spot serum blended with argan oil 120ml,سيروم فاستر للعناية بالبقع المركزة مع زيت الأركان 120 مل,BR-FA853ST20KB7CNAFAMZ,235.00,Faster,Serums
-161a3031-d7e9-4655-9123-046ddaf04cf0,Ever Pure Warm Vanilla For Women Body Lotion 236ml,لوشن الجسم إيفر بيور برائحة الفانيليا الدافئة 236 مل,BR-EV098ST2B42CRNAFAMZ,350.00,Ever Pure,Women Lotions
+161a3031-d7e9-4655-9123-046ddaf04cf0,Ever Pure Warm Vanilla For Women Body Lotion 236ml,لوشن الجسم إيفر بيور برائحة الفانيليا الدافئة 236 مل,BR-EV098ST2B42CRNAFAMZ,320.00,Ever Pure,Women Lotions
 161cad6d-e816-4604-b2a2-98bb3fc69480,Fossil for men,فوسيل رجالي,BH2468912,4900.00,Generic,Watches Men
 162f1de2-fbf2-44f1-b939-ac1555b431ac,Hugo Boss Men's Watch 1514291 - Original,ساعة هوجو بوس رجالي 1514291 - أوريجينال,1514291,5500.00,HUGO BOSS,Watches Men
 1632d26e-f474-4faf-b69c-77a2e294d8e9,Shabu chandelier,ثريا شابو,JO-239,1900.00,Joky Lights,Lighting
@@ -1181,7 +1182,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 16bfe34d-9958-4922-ac4a-01fc8711a4a5,Long wavy blonde wig with brown gradient wigs for women natural looking fashion.,باروكة طويلة مموجة باللون الأشقر مع تدرج بني للنساء – بمظهر طبيعي أنيق وعصري.,B0GT6C1GRR,740.00,Generic,"Hair Extensions, Wigs & Accessories"
 16c1c815-349c-4d15-ba7b-bc4a41f95dee,Heavy-Duty Cable Machine Grips with 2 Carabiners – Multicolor,مقابض كابل رياضية شديدة التحمل مع 2 خطاف كارابينر – متعددة الألوان,B0FCCQTMVJ,1599.00,Generic,Exercise & Fitness Accessories
 16c35e8d-b6a3-4481-84e3-d256fea049b0,International Foldable Chess Board for 2 Players – Ages 6+ – Multicolor,رقعة شطرنج دولية قابلة للطي للاعبين – من عمر 6 سنوات – متعددة الألوان,B098TYL8QC,619.00,Generic,Baby & Toddler Toys
-16c82974-190e-4a25-8bd0-1710031a955e,Lattafa Ramz Gold Eau De Parfum - For Unisex 100 ml,لطافة رمز جولد او دي بارفان - للجنسين 100 مل,BR-LA924PF2MJIB0NAFAMZ,870.00,Lattafa,Fragrance Women
+16c82974-190e-4a25-8bd0-1710031a955e,Lattafa Ramz Gold Eau De Parfum - For Unisex 100 ml,لطافة رمز جولد او دي بارفان - للجنسين 100 مل,BR-LA924PF2MJIB0NAFAMZ,760.00,Lattafa,Fragrance Women
 16cc397c-88fe-4d37-a0f4-9f229dac7f2a,DILLARDS Short Thermal Wig – Washable & Heat-Styling Friendly,باروكة شعر قصيرة حرارية – قابلة للغسيل والتصفيف بالحرارة – DILLARDS,B0FXBQ7SY6,540.00,Generic,"Hair Extensions, Wigs & Accessories"
 16d0d4e3-8362-49df-a6a1-57091a2de4d4,"Ariston NoFrost Top Freezer Refrigerator , 590 Liter Inverter Motor,Silver",ثلاجة بفريزر علوي اريستون ، سعة 590 لتر ، نوفروست ، بانفرتر ، فضي ,1MARREFSART78F65T098,58399.00,Ariston,Refrigerators
 16da55fe-7744-4d04-8fb5-c51d1853538d,"Silicone waterproof swim cap for men and women, flexible fit",بونيه سباحة سيليكون مقاوم للماء للرجال والنساء، مرن ومناسب للشعر الطويل والمتوسط,100788,283.00,Generic,Swimming & Diving
@@ -1232,7 +1233,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 17baebf5-44b2-40aa-b6a0-19e0d8a014de,Max Clean Bathroom Cleaner and Disinfectant - 750 ml,منظف ومطهر الحمامات ماكس كلين - 750 مل,KZ-B08WJJ9SK5,138.00,Generic,Care and Cleaning Products
 17c3f99c-7beb-4578-92f2-6061a6971c2f,"Ultra Steam Iron - UI24BKSE2 (300ml Tank, 2400 Watt, Blue & White)",مكواة بخار Ultra - UI24BKSE2 (سعة خزان 300 مل، 2400 وات، أزرق وأبيض),1SULIRSTUI24BKSEL022,1449.00,ULTRA,Irons
 17c95121-d11d-4c7f-bbdd-a8c03617b822,Michael Kors Watch For Women MK5870,ساعة مايكل كورس للسيدات MK5870 – أوريجينال,MK5870,5500.00,Generic,Watches Women
-17cb5ad0-fbb5-4979-9418-e36f0bdd521b,Bath & Body Works into the night body cream 226g,كريم الجسم الليلي من باث آند بودي وركس، 226 جم,BR-BA116ST2QJD8ZNAFAMZ,760.00,Bath and Body Works,Womens Body Moisturizers
+17cb5ad0-fbb5-4979-9418-e36f0bdd521b,Bath & Body Works into the night body cream 226g,كريم الجسم الليلي من باث آند بودي وركس، 226 جم,BR-BA116ST2QJD8ZNAFAMZ,730.00,Bath and Body Works,Womens Body Moisturizers
 17cbfacb-e8f3-4dfc-8017-1c86632576e8,Kolagra Bikini Whitening Cream 50 Ml,كولاجرا كريم تفتيح المناطق الحساسة لتفتيح منطقة البيكيني و الإبطين، مع مكونات فع,FS-KO681ST1XWUAONAFAMZ,220.00,Kolagra,Feminine Hygiene
 17d0216b-bf1c-4279-9acb-d1cf1e9c06da,Ultrasonic Blackhead Remover Facial Skin Scrubber - White,جهاز إزالة الرؤوس السوداء بالموجات فوق الصوتية - أبيض,B0GVBHZ1WK,350.00,Generic,Face
 17d93c3e-e883-40c2-b26b-b10f1208ffb0,Michael Kors Watch For Women MK6714,ساعة مايكل كورس النسائية MK6714 - أوريجينال,MK6714,5500.00,Generic,Watches Women
@@ -1242,7 +1243,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 1800db3e-6bbb-4841-9bbc-b1e8cd223983,Golden Royal Safezone Notebook wired/HardCover,جولدن رويال دفتر Safezone مربوط / غلاف صلب,DW-100080023,200.00,Generic,Office Products
 1804062c-d9e4-4e7b-94a9-6a8a39c8b55e,Elevana BUNNY BOUND Baby Diaper Cream 30ml,إليفانا باني باوند كريم حفاضات للأطفال 30 مل,LV-DIAPER-CREAM-30ML,30.00,Elevana,Diaper Creams
 18047c6b-e6d7-4c37-828b-c89dc44678b4,Tommy Hilfiger Watch 1781745 - Original,ساعة تومي هيلفيغر 1781745 - أوريجينال,1781745,3900.00,Tommy Hilfiger,Watches Women
-18086662-e36c-4f0b-bfb0-fe815a1d7469,Lattafa Ejaazi - EDP - For Men - 100 Ml,لطافة جازي - أو دو برفيوم - للرجال - 100 مل,BR-LA924PF06M20MNAFAMZ,850.00,Lattafa,Fragrance Men
+18086662-e36c-4f0b-bfb0-fe815a1d7469,Lattafa Ejaazi - EDP - For Men - 100 Ml,لطافة جازي - أو دو برفيوم - للرجال - 100 مل,BR-LA924PF06M20MNAFAMZ,820.00,Lattafa,Fragrance Men
 180a59c6-8dcf-41b7-a736-3f41a93e7d27,Wegz Locked Notebook,ويجز دفتر ملاحظات مغلق,DW-100010018,200.00,Generic,Office Products
 1815ad2a-8e63-44e0-a3a0-c23685c4769b,Vaseline Intensive Care Cocoa Butter Lotion - 400ml,لوشن فازلين للعناية المكثفة برائحة الكاكاو - 400 مل,BR-VA850ST0GO4EONAFAMZ,245.00,Vaseline,Women Lotions
 18203762-020c-4610-be39-ecd9bf091264,Malaysian Sports Chalk Blocks for Weightlifting & Climbing,طباشير رياضية ماليزية على شكل مكعبات لرفع الأوزان والتسلق,B0DXLKVS8F,143.00,Generic,Sports & Accessories
@@ -1295,7 +1296,6 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 19136a63-6158-404b-bd08-491b57e33253,"Adjustable 2-piece sports wrist and ankle weights suitable for running, walking,",أوزان معصم وكاحل رياضية 2 قطعة   قابلة للتعديل   مناسبة للجري، المشي، التمارين ,B0GWFH7PNN,779.00,Generic,Exercise & Fitness Accessories
 19149c18-f210-4df2-be16-e525a56f4e99,Hugo Boss Watch Hero Sport 1513755 - Original,ساعة هوجو بوس هيرو سبورت 1513755 - أصلية,1513755,5500.00,HUGO BOSS,Watches Men
 19171483-5dfc-44c8-a3d0-ee4f622d3511,Emporio Armani Men Watch Renato AR11078 -Original,ساعة إمبريو أرماني رجالي Renato AR11078 - أصلية.,AR11078,5500.00,Emporio Armani,Watches Men
-191d5265-9aa0-4b16-bed8-85418eb90a58,Nour GC-SS544 – 4 Burner Stainless Steel Gas Stove with Self-Ignition,بوتاجاز نور GC-SS544 – 4 شعلات ستانلس ستيل مع إشعال ذاتي,MF-6224003762466,5786.00,Nour,Ranges & Cooktops
 192223fc-5be7-4393-a204-48ce76ef51b1,St Ives Moisturizer Renewing Collagen Elastin - 283 G,مرطب سانت آيفز لتجديد الكولاجين والإيلاستين - 283 جم,BR-ST310ST04XMN9NAFAMZ,670.00,ST. Ives,Moisturizers
 19224c9e-f43e-46cd-b9c9-4b023c968bcd,"Double Wall Insulated Travel Coffee Mug with Lid – 18oz, White",مج حراري للسفر مزدوج الجدار مع غطاء – 18 أونصة، أبيض,B08R19TSV1,350.00,Generic,Thermo Flasks
 192a498a-8220-41a6-a0b6-b3af64159db0,Shein Heart-Shaped Thermal Porcelain Mug,مج شي إن بورسلين حراري بتصميم قلب,SHEIN-HEAR-1-2411,215.00,Generic,Mugs
@@ -1310,7 +1310,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 1950f5b9-2cbd-46c6-acb3-7089c8c75ef9,AAone Set Of 2 Egg Plates,ايه ايه وان طقم 2 طبق بيض,SMB-6223015243697,263.35,AAone,Trays
 19512983-950e-4a2c-a5ce-a90e3751f26d,Foldable 8L Camping Water Storage Bag,حقيبة مياه تخييم قابلة للطي سعة 8 لتر,B0GWN5G6C7,450.00,Generic,Camping and Hiking
 195129f0-9c3c-43bf-95b4-ee66f69a90a4,Balea Pallia 7 Face Capsules Retino,باليا باليا 7 كبسولات للوجه ريتينو,BR-BA683ST2LZJUJNAFAMZ,215.00,Balea,Masks
-19545124-5ae5-4ff0-af5b-11d56ccecf9b,Champ ever pure wild body spray for men 236ml,سبراي الجسم تشامب إيفر بيور وايلد للرجال 236 مل,BR-CH710PF1RIITFNAFAMZ,340.00,Ever Pure,Men Spray
+19545124-5ae5-4ff0-af5b-11d56ccecf9b,Champ ever pure wild body spray for men 236ml,سبراي الجسم تشامب إيفر بيور وايلد للرجال 236 مل,BR-CH710PF1RIITFNAFAMZ,310.00,Ever Pure,Men Spray
 195af6c9-3966-4532-a439-07235c09e15b,"Ryncoco Silicone Oven Mitts, 1 Pair Heat Resistant Oven Gloves - Non Slip Cookin",جوانتي فرن من السيليكون مقاوم للحرارة ومقاوم للانزلاق للفرن والمطبخ والشواء والط,EG-B08PV99H4P,468.00,Generic,Aprons & Gloves
 196530ab-1308-4139-bc21-9e4aea3bdbd0,Guess Watch For men Original,ساعة جيس رجالي - أصلية,BN30283725,4900.00,Generic,Watches Men
 196a170d-ec21-488c-80d7-37f37e6c396c,Maybelline Fit Me Liquid Concealer 10 Light,ميبلين فت مي – خافي عيوب سائل – رقم 10 لايت,ZAWY-9382-V2,227.00,MAYBELLINE NEW YORK,Concealers & Correctors
@@ -1323,9 +1323,9 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 19991925-64d2-4998-ab4d-59beac91eff1,"Boys Black Football T-Shirt Comfortable, Breathable Design",تيشيرت كرة قدم أسود للأولاد زي رياضي عملي لعشاق الساحرة المستديرة,AJ-FOOTBALL-T-SHIRT-0036-BR-5,350.00,Anja sports,Boys Activewear
 19a7675f-8c55-420f-a818-00fb35cbe7be,Hahky Anak Planner,هكي أنك مخطط,DW-110010007,215.00,Generic,Office Products
 19aab6f5-0f58-4cf1-b3c2-6f29da6aaecc,Dark Marbel,رخام داكن,DW-110020005,200.00,Generic,Office Products
-19b47e89-7fa3-41f9-96cb-8db27215588b,Carmex Fresh Cherry Daily Care Moisturizing Lip Balm SPF 15 Sunscreen 10g,مرطب شفاه كارمكس للعناية اليومية بالكرز المنعش مع عامل حماية من الشمس,BR-CA391ST2PYQ1FNAFAMZ,244.00,Carmex,Lip Care
+19b47e89-7fa3-41f9-96cb-8db27215588b,Carmex Fresh Cherry Daily Care Moisturizing Lip Balm SPF 15 Sunscreen 10g,مرطب شفاه كارمكس للعناية اليومية بالكرز المنعش مع عامل حماية من الشمس,BR-CA391ST2PYQ1FNAFAMZ,214.00,Carmex,Lip Care
 19c161e2-5c37-4ee1-8a61-a6bb9423c43f,Ceiling lamp 40x15 cm - shiny gold,مصباح سقف 40x15 سم - ذهبي لامع,JO-362,500.00,Joky Lights,Lighting
-19c285d9-c761-4881-aa72-d416980f3058,Bath & Body Works Gingham Shea Butter Hand Cream 29ml,كريم يد بزبدة الشيا من باث آند بودي وركس – جينغهام 29 مل,BR-BA116ST30RL43NAFAMZ,420.00,Bath and Body Works,Women Lotions
+19c285d9-c761-4881-aa72-d416980f3058,Bath & Body Works Gingham Shea Butter Hand Cream 29ml,كريم يد بزبدة الشيا من باث آند بودي وركس – جينغهام 29 مل,BR-BA116ST30RL43NAFAMZ,390.00,Bath and Body Works,Women Lotions
 19d43957-5e98-429f-8b93-a3c4acc9490a,Six Mutual arm chandelier -Shiny gold-code 282,ثريا بستة أذرع متبادلة - ذهب لامع - رمز 282,JO-282,1710.00,Joky Lights,Lighting
 19d6b9f4-ff91-4b5e-9d58-542066a35320,Long wavy wig with bangs ombre golden brown – natural looking synthetic hair wig,باروكة طويلة مموجة مع غرة بتدرج أومبري بني ذهبي – باروكة طبيعية المظهر بشعر صناع,B0GTNBF3NP,625.00,Generic,"Hair Extensions, Wigs & Accessories"
 19d85b9f-4c8c-4712-b1b0-6994accf08af,Tommy Hilfiger Watch For Men 1792004 - Original,ساعة تومي هيلفيغر للرجال 1792004 - أصلية,1792004,3900.00,Tommy Hilfiger,Watches Men
@@ -1400,7 +1400,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 1b5ced66-4ab8-453e-8696-997399f84c95,Lotus Argan oil 125 ml ,زيت الأرجان من لوتس 125 مل,6224009103034,500.00,Lotus,Hair & Scalp Treatments
 1b689f01-b064-4d2e-bbc2-450442c8a78d,"Beauty and the Beast Rose in Glass – Colorful LED Rose, White",وردة الجميلة والوحش الزجاجية – وردة LED ملونة، أبيض,B0FPD8TN77,580.00,Generic,Artificial Flowers
 1b6947b7-3e30-4581-8cfa-428a1efd671d,Audemars Piguet Royal Oak Offshore Diver - Master Copy,أوديمار بيجيه رويال أوك أوفشور دايفر - ماستر كوبي,DE257I99755,4900.00,Generic,Watches Men
-1b7055e4-5e31-4c8d-898d-c3886408906b,NOW Solutions 100% Pure Vegetable Glycerine 473ml,جلسرين نباتي نقي 100% من ناو سوليوشنز 473 مل,NO262ST25ELUBNAFAMZ,1465.00,NOW Solutions,Moisturizers
+1b7055e4-5e31-4c8d-898d-c3886408906b,NOW Solutions 100% Pure Vegetable Glycerine 473ml,جلسرين نباتي نقي 100% من ناو سوليوشنز 473 مل,NO262ST25ELUBNAFAMZ,1610.00,NOW Solutions,Moisturizers
 1b73a1c1-be52-4963-81c6-5f35a5aabdf3,Enzo Waffle Maker 1000W,صانعة وافل إنزو 1000 وات,miza-b0dst9tmdz,1999.00,ENZO,Toasters & Sandwich-Waffle Maker
 1b740e81-f6f8-4390-b046-4d127a50adac,Neoprene Dumbbells 3kg x 2 – Red,دمبلز نيوبرين 3 كجم × 2 – أحمر,B0F5QMRQDC,1150.00,Generic,Exercise & Fitness Accessories
 1b76bfdf-c348-4a52-8349-cec50a0f6a6e,"EVA Foam Yoga Block for Yoga, Pilates & Stretching",بلوك يوجا من إسفنج EVA لليوجا والبيلاتس والتمدد,B0CKNJKW4H,439.00,Generic,Exercise & Fitness Accessories
@@ -1411,7 +1411,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 1b804110-6f96-4dba-976f-1e6bee4a68d2,300pcs Plastic 3D Stars Glow in the Dark Stickers Night Luminous Wall Decal Stic,300 قطعة من ملصقات النجوم البلاستيكية ثلاثية الأبعاد المتوهجة في الظلام، ملصقات,KZ-B092F1DQWT,180.00,Generic,Home decor Others
 1b8468e3-7cde-4c33-b24e-84cf5e2a8a4d,Multifunctional Wire Stripper and Cutter Pliers 7-Inch,كماشة تعرية وقص الأسلاك متعددة الوظائف 7 بوصات,B0HRFMTCXX,350.00,Generic,Tools & Equipment
 1b8768ca-1561-4cf5-9a1a-41c2c3cb1771,Leather Cangro Espadrilles - Black,إسبادريل كانغرو جلدي ــ أسود,CANGRO-BLACK-1,1100.00,Leazus,Mens shoes
-1b8ed180-266b-4a66-9fda-d8a0f8f499ee,Ever Pure Night Bloom For Women Fragrance Mist 236ml,رذاذ عطر إيفر بيور نايت بلوم للنساء 236 مل,BR-EV098PF345ZWJNAFAMZ,360.00,Ever Pure,Women Mists
+1b8ed180-266b-4a66-9fda-d8a0f8f499ee,Ever Pure Night Bloom For Women Fragrance Mist 236ml,رذاذ عطر إيفر بيور نايت بلوم للنساء 236 مل,BR-EV098PF345ZWJNAFAMZ,278.00,Ever Pure,Women Mists
 1b94b0f8-73f6-49d7-945d-5f0672ce8ce4,Wall lamp code564,مصباح حائط الرمز 564,JO-564,1035.00,Joky Lights,Lighting
 1b962a40-d424-4fea-b58b-96548aa3d460,Tommy Hilfiger Men's Watch Asher 1791856 - original,ساعة تومي هيلفيغر للرجال آشر 1791856 - أصلية,1791856,3900.00,Tommy Hilfiger,Watches Men
 1b997273-03ac-474e-9059-11ea00a37129,Multi-Purpose Shoe and 10-Tier Storage Organizer,جزامة 10 أدوار متعددة الاستخدامات,multi-purp-1-6502,700.00,Generic,Shoe Racks & Cabinets wood
@@ -1523,7 +1523,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 1d6cc223-f265-4f6a-a908-1e7d7000526a,The Diamond,الألماس,THE-RANDOM-DIAMOND-COPY,15090.00,YARN,Carpet & Rugs
 1d71359f-bf96-49e8-9b4f-6eb283ee9e54,Michael Kors Watch For Women MK7255,ساعة مايكل كورس النسائية MK7255 - أوريجينال,MK7255,5500.00,Generic,Watches Women
 1d723813-4152-4a27-9cd4-e2dc0f980a18,USB Cold Mist Humidifier & Aroma Diffuser with Starlight,مرطب هواء وضباب بارد USB مع موزع عطور وإضاءة ستارلايت,B08YXSGKTL,399.00,Generic,Humidifiers
-1d7663d1-22a0-426b-93f9-bae3217dd3bf,Soap & Glory Hand Food Hydrating Hand Cream 125ml,كريم اليدين المرطب هاند فود من سوب آند جلوري 125 مل,SO211ST0ZWWZ7NAFAMZ,670.00,Soap and Glory,"Hand Sanitizer , Wash & care"
+1d7663d1-22a0-426b-93f9-bae3217dd3bf,Soap & Glory Hand Food Hydrating Hand Cream 125ml,كريم اليدين المرطب هاند فود من سوب آند جلوري 125 مل,SO211ST0ZWWZ7NAFAMZ,640.00,Soap and Glory,"Hand Sanitizer , Wash & care"
 1d7703d1-8fab-4614-a6b3-6493fb8c821c,Rechargeable Electronic English Flash Card Reader for Kids,قارئ كروت تعليمية إلكتروني للأطفال باللغة الإنجليزية قابل للشحن,rechargeab-1-8856,165.00,Generic,Learning & Education
 1d7d563c-203c-45bb-a015-38465b82da37,Legit Salbots One-Piece Swimsuit with Hoodie & Pocket – Yellow,ليجيت سالبوتس مايوه قطعة واحدة بغطاء رأس وجيب – أصفر,1908YELLOWXXL,943.00,Generic,Girls Swimsuit
 1d7e8d54-c5c2-4b41-a2d3-eda31480bdb6,Prestige Bakeware Tray Round Silver China,ايه ايه وان صنية مدورة فضي,SMB-5900132300755,458.85,Prestige,Trays
@@ -1551,7 +1551,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 1df4122c-4586-499d-83ff-13137c33ba2d,Girls Black Sports Pants,بنطلون رياضي أسود للبنات,AJ-GENERAL-PANTS-0162-GR-2,550.00,Anja sports,Girls Activewear
 1dfbfec5-f675-46cb-839e-5e2452f380a9,Old Spice Bearglove Deodorant Stick 50ml,مزيل عرق أولد سبايس بير جلوف 50 مل,OL905ST39AASXNAFAMZ,340.00,Old Spice,Women Deodorants & Antiperspirant
 1e067900-dc1d-4756-a43b-a08988ab2edd,Round Nuts Wooden Platter,طبق خشبي مكسرات دائري,1-11-1-1253,700.00,Home pro,Tableware
-1e0994f4-9484-4e70-8506-0b7bf989b759,Victoria's Secret Very Sexy Night Fine Fragrance Lotion 250ml,لوشن الجسم المعطر فيري سيكسي نايت من فيكتوريا سيكريت 250 مل,VI524ST2DKSL9NAFAMZ,1710.00,Victoria's Secret,Women Lotions
+1e0994f4-9484-4e70-8506-0b7bf989b759,Victoria's Secret Very Sexy Night Fine Fragrance Lotion 250ml,لوشن الجسم المعطر فيري سيكسي نايت من فيكتوريا سيكريت 250 مل,VI524ST2DKSL9NAFAMZ,1680.00,Victoria's Secret,Women Lotions
 1e0ca51d-7737-4661-8f1a-71a240cac39d,Autumn Laundry Basket,سلة غسيل الخريف,9-17-1-5255,990.00,Home pro,Clothing & Closet Storage
 1e0ff9f6-a716-4faa-a6c0-d9d7fc781865,Makeup PVC Organizing Clutch Bag,حقيبة مكياج بى فى سى,brst-make-pink,79.00,Brand Stores,Makeup Bags and organizer
 1e1361b0-bf41-443c-b3f8-16f5ff5e4826,DILLARDS Clip-In Ponytail Hair Extension 61 cm Medium Brown,وصلة شعر ذيل حصان بمشبك من DILLARDS – 61 سم بني متوسط,B0FXBQ5N3S,345.00,Generic,"Hair Extensions, Wigs & Accessories"
@@ -1630,7 +1630,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 1f75c15a-8d7b-4d75-be0a-d0c6007f39e5,5-arm ball chandelier - shiny gold - code075,ثريا كروية بخمسة أذرع - ذهبية لامعة - الرمز 075,JO-075,1790.00,Joky Lights,Lighting
 1f7b3a20-2e7d-40ba-9b96-59a3d8b19dea,Milestone She Fashion Body Spray For Women 200ml,رش عطر ميلستون للجسم للنساء 200 مل,ZAWY-8485-V16,88.00,Milestone,Women Sprays
 1f80ed3b-b95b-44fb-bd98-1d465e543234,Elegant Rose Bouquet Elegant Look and Modern Home Decor for Luxury Home (White),باقة ورد أنيقة بمظهر فاخر لتزيين المنزل العصري (باللون الأبيض),GE810FD2YZXS1NAFAMZ,390.00,Generic,Artificial Flowers
-1f837ac3-f1c2-478d-8fcb-b82fd110d2c5,Numbuzin No.2 Rose PDRN Collagen 2X Plumping Serum 30ml,سيروم نومبوزين رقم 2 روز PDRN كولاجين 2X لامتلاء البشرة 30 مل,NU670ST1YVAK7NAFAMZ,1190.00,Numbuzin,Serums
+1f837ac3-f1c2-478d-8fcb-b82fd110d2c5,Numbuzin No.2 Rose PDRN Collagen 2X Plumping Serum 30ml,سيروم نومبوزين رقم 2 روز PDRN كولاجين 2X لامتلاء البشرة 30 مل,NU670ST1YVAK7NAFAMZ,1210.00,Numbuzin,Serums
 1f85ba2a-b328-4ea5-b7e6-ceb6bc5d984f,Womens Shoulder Bag,حقيبة كتف نسائية,hb-ge810fc1p76b0nafamz,380.00,Generic,Bags & Wallets
 1f88376a-a57f-4b22-b666-619026c9792f,IBRAQ Tobacco Mini Perfume Collection 9 x 20ml,مجموعة عطور إبراق توباكو المصغرة 9 × 20 مل,IB520PF22BTL3NAFAMZ,3460.00,IBRAQ,Fragrance Women
 1f8a5730-0ec5-4169-89af-db82bdc9b4cc,Emporio Armani Men's Watch - AR5983 - Orignal,ساعة إمبوريو أرماني رجالي AR5983 - أوريجينال,AR5983,5500.00,Emporio Armani,Watches Men
@@ -1705,7 +1705,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 20b7f7f0-ef45-45c1-92bf-0c6444361708,"25cm Mini Pilates Ball, Mini Exercise Ball for Pilates, Yoga, Strengthening ",كرة بيلاتس صغيرة 25 سم، تمارين كرة صغيرة للبيلاتس واليوغا وتمارين تقوية عضلات ,Z0856EAFB814874BA4548Z,409.00,Generic,Exercise & Fitness Accessories
 20bba1ee-60b7-403d-be0a-49fad5bc48ab,Medical full corset corset,مشد طبي كامل,VIOLA-KND021,1620.00,Generic,Womens Corsets
 20c29cf9-242e-4fe2-935a-52a109fb9674,Microfiber Hair Towel,منشفة شعر من المايكروفايبر,FL-MICROFIBER-HAIR-TOWEL,400.00,Flamingo,Hair Accessories
-20c2fd28-5b36-4053-8527-b82127cd93a9,DKHOON EMIRATES Crown Black Eau de Parfum 100ml,دخون الإمارات كراون بلاك عطر 100 مل,DK431PF287A33NAFAMZ,1620.00,DKHOON EMIRATES,Fragrance Unisex
+20c2fd28-5b36-4053-8527-b82127cd93a9,DKHOON EMIRATES Crown Black Eau de Parfum 100ml,دخون الإمارات كراون بلاك عطر 100 مل,DK431PF287A33NAFAMZ,1540.00,DKHOON EMIRATES,Fragrance Unisex
 20c7d2eb-55b2-4294-85a8-81580276e659,Fishing Rod 8 Hole,جوبية صيد سمك 8 فتحة,EG-B0923GPJN1,220.00,Generic,Camping and Hiking
 20c94253-cb1b-4e19-95e0-13c5ffc9ea1f,AREEJ KHAMRAH INSPIRED BY KHAMRAH,أريج خمرة مستوحى من خمرة (ماء عطر),AKIBK,130.00,Fragrance and Fabric,Fragrance Unisex
 20c9613a-a1c1-4d2d-92f3-f10e5f3491a6,Men’s Hoodie with Slow-Zip – Casual & Comfortable,هودي رجالي بسحّاب بطيء – كاجوال ومريح,1488G14X,568.00,Generic,Womens Hoodies & Sweatshirts
@@ -1732,13 +1732,13 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 2135ad3d-ea35-47f1-aa07-52631f5d448b,Amaran EDP Kings & Queens Blossom For Women 100ml,أماران كينغز آند كوينز بلوسوم – عطر نسائي – 100 مل,ZAWY-8002,440.00,Generic,Fragrance Women
 213a9681-e23d-4bb7-872d-a79c0f03e2b3,Chandelier Track 3 Club Shiny Gold Code171,ثريا تراك 3 كلوب ذهبي لامع الرمز 171,JO-171,1100.00,Joky Lights,Lighting
 21469766-c683-42da-814d-f403fc6626c5,Michael Kors Watch For Women MK6945,ساعة مايكل كورس النسائية MK6945 - أوريجينال,MK6945,5500.00,Generic,Watches Women
-21493ebe-5f06-4e71-aff7-268a96b899d8,Ever Pure Cotton Candy For Women Gift Set,مجموعة هدايا إيفر بيور للنساء برائحة حلوى القطن,BR-EV098PF2VE1APNAFAMZ,715.00,Ever Pure,Women Sprays
+21493ebe-5f06-4e71-aff7-268a96b899d8,Ever Pure Cotton Candy For Women Gift Set,مجموعة هدايا إيفر بيور للنساء برائحة حلوى القطن,BR-EV098PF2VE1APNAFAMZ,685.00,Ever Pure,Women Sprays
 2153b924-33a0-41c8-b073-de98df328b0a,"Femfresh Daily Intimate Care Set, Wash 250ml + Spray 125ml",فيم فريش مجموعة العناية اليومية بالمناطق الحساسة، غسول 250 مل سبراي 125 مل,BR808ST2F1G77NAFAMZ,695.00,Fem Fresh,Feminine Care
 21561a9c-d523-4dea-b000-7a259f45e9fd,Michael Kors Watch For Women MK6974,ساعة مايكل كورس النسائية MK6974 - أوريجينال,MK6974,5500.00,Generic,Watches Women
 2159dd53-dcfa-4dfa-a56c-86b47ae66771,"3-Piece Clear Heat-Resistant Glass Dish Set, 1.5 L, 2.0 L and 3.0 L Sizes",طقم أطباق زجاج حراري شفاف 3 قطع بمقاسات 1.5 لتر و2.0 لتر و3.0 لتر,ZF55BFFB2E3E97E6DFB8EZ,820.00,Bariq homes,sets
 21619dd8-9bc6-4b29-a964-c87a58bd015d,Womes Shoulder Bag Cross-body Bag Made From Leather,حقيبة كتف نسائية كروس بودي مصنوعة من الجلد,hb-ge810fc1fp362nafamz,310.00,Generic,Bags & Wallets
 21644393-ab49-4662-9c3a-975f2c47f6e4,Fun LED Duck Night Light Silicone Touch Lamp Rechargeable,مصباح ليلي LED على شكل بطة من السيليكون قابل للشحن,B0CSWDRP6C,399.00,Generic,Lighting
-2164d0c6-bace-4f34-827a-fc8ac81d874d,Advanced clinicals coconut oil moisturizing cream 454g,كريم مرطب بزيت جوز الهند من أدفانسد كلينيكالز، 454 جرام,BR-AD587ST258MBONAFAMZ,1130.00,Advanced clinicals,Moisturizers
+2164d0c6-bace-4f34-827a-fc8ac81d874d,Advanced clinicals coconut oil moisturizing cream 454g,كريم مرطب بزيت جوز الهند من أدفانسد كلينيكالز، 454 جرام,BR-AD587ST258MBONAFAMZ,1100.00,Advanced clinicals,Moisturizers
 21651c80-bdbf-4494-b1d8-1745900e1a23,Bleanser Multi-Purpose Blender – Powerful Copper Motor,خلاط Bleanser متعدد الاستخدامات – موتور نحاسي قوي,NS-GE810HA32IG3BNAFAMZ,1500.00,Generic,Blenders
 2168df26-4d97-4e09-b241-9d0af3ad1f2e,Cleaning Tools Organizer,منظم أدوات التنظيف,NS-GE810FD08ZRUONAFAMZ,220.00,Generic,Storage & Organization
 2169fbab-0a32-41bf-9292-42f2a59ee0db,Hair Burst Longer & Stronger Shampoo for Curly & Wavy Hair 350ml,Hair Burst شامبو هيربرست للشعر الكيرلي والويفي 350 مل,BR-HA811ST1ZZ0FPNAFAMZ,730.00,HAIRBURST,Women Shampoo & Conditioner
@@ -1748,7 +1748,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 217ff5e4-12ab-46eb-8d4d-28a7902f6eae,Womens cross bags,شنط كروس حريمي,hb-ge810fc29vogsnafamz,210.00,Generic,Bags & Wallets
 2184b83d-6261-43de-ace1-b07f023cd4ce,Rechargeable UV Flashlight with White Side Light,كشاف UV قابل لإعادة الشحن بإضاءة جانبية بيضاء,B0HRVNFYP5,499.00,Generic,Flashlights
 218664a8-b157-42f1-8545-be191de708fb,Cross-body Bag Made From Leather,شنطه كتف أو كروس من افخم انواع الجلد موضه,hb-ge810fc0nl6wjnafamz,500.00,Generic,Bags & Wallets
-2186e7d5-36ba-4976-a2c0-d2b7e2344e6f,Beauty of Joseon Relief Sun Aqua-Fresh Rice SPF50+ 50ml,واقي شمس بيوتي أوف جوسون ريليف صن أكوا فريش بالأرز SPF50+ ‏50 مل,BE877ST368OCZNAFAMZ,815.00,Beauty of Joseon,Masks
+2186e7d5-36ba-4976-a2c0-d2b7e2344e6f,Beauty of Joseon Relief Sun Aqua-Fresh Rice SPF50+ 50ml,واقي شمس بيوتي أوف جوسون ريليف صن أكوا فريش بالأرز SPF50+ ‏50 مل,BE877ST368OCZNAFAMZ,785.00,Beauty of Joseon,Masks
 218b9be7-72d8-4a78-8085-21b1d36cb818,"maualiyal Baby Mat Play Mat for Children, Foldable Non-Slip Reversible Mat for B",حصيرة لعب للأطفال من ماواليال، قابلة للطي ومضادة للانزلاق وقابلة للعكس للأطفال و,KA-B0922GK836,330.00,Generic,Kids supplies and toys
 2193c931-e777-424d-a267-661fd287e849,Thermal hair wig medium model fiber accepts washing and iron shower medium leng,باروكه شعر حرارى موديل متوسط فايبر يقبل الغسيل والمكواة والسيشوار طول متوسط,WS-B0D8C4JTR4,490.00,Generic,"Hair Extensions, Wigs & Accessories"
 21997ae8-8325-4319-9af4-5efb70c804fb,Luma Bela Toaster 700 Watt,توستر لوما بيلا – 700 وات,b0d9895277,900.00,Generic,Toasters & Sandwich-Waffle Maker
@@ -1772,7 +1772,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 21e1a209-b656-4718-9763-db9c425a03e4,EQQUAL BERRY Deep Cera Bakuchiol Plumping Serum 30ml,سيروم ديب سيرا باكوتشيول لامتلاء البشرة من EQQUAL BERRY 30 مل,EQ141ST2H4XH5NAFAMZ,1030.00,EQQUAL BERRY,Serums
 21e2460e-8f5c-4f7a-ac66-e12e295124a6,Guess Watch For men Original,ساعة جيس رجالي - أصلية,FO7895410,4900.00,Generic,Watches Men
 21e566b8-619c-4213-b7fc-46c07cc576a8,Mommy Baby Diaper Bag with Multiple Pockets,شنطة مامي بيبي واسعة لمستلزمات الأطفال,GE810DI31QBWZNAFAMZ,419.00,Generic,Diaper Bags
-21eea05c-3ded-48a8-b12f-c531b7b287f7,Carmex Fresh Cherry Moisturizing Lip Balm SPF 15 4.25g,بلسم شفاه كارمكس المرطب بنكهة الكرز الطازج SPF 15 وزن 4.25 جم,CA391ST2NGVHTNAFAMZ,275.00,Carmex,Lip Care
+21eea05c-3ded-48a8-b12f-c531b7b287f7,Carmex Fresh Cherry Moisturizing Lip Balm SPF 15 4.25g,بلسم شفاه كارمكس المرطب بنكهة الكرز الطازج SPF 15 وزن 4.25 جم,CA391ST2NGVHTNAFAMZ,245.00,Carmex,Lip Care
 21f00cbe-a80a-4909-8c4b-417ce66eddb3,Estelle Clip in Full Fringe Bangs-Black,مشبك عقد بشراشيب كاملة - اسود، من استيل,WS-B091J5NPZX,185.00,Generic,"Hair Extensions, Wigs & Accessories"
 21f1b925-550f-414b-83b9-a95399642e29,10-Piece Glass Yogurt & Dessert Jar Set with Cartoon Faces and Lids,طقم برطمانات زجاج للزبادي والحلوى بوجوه كرتونية وأغطية، 10 قطع,Z87ED778E2DAD85B8340BZ,308.00,Generic,Food Containers
 21f51beb-68ea-4980-9029-d8af0a862c48,Reys womens analog watch LEATHER-GOLD AND SILVER R2019-LGS,ساعة رييس نسائية أنالوج جلد ذهبي وفضي R2019-LGS,MF-6222023117846,1285.00,Reys,Watches Women
@@ -1824,7 +1824,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 22bd2dc2-bce8-46aa-9389-09dcb131b440,LSJY LJ-5960 Rechargeable LED Emergency Light ,كشاف طوارئ LED قابل لإعادة الشحن LSJY LJ-5960 ,B0B37NLW5T,399.00,Generic,Flashlights
 22be6a04-ca8f-48b4-a8ff-ddf6b5088187,Womens Cross Shoulder Bag And Small Bag,حقيبة كتف نسائية وحقيبة صغيرة,hb-ge810fc1lvp2mnafamz,169.00,Generic,Bags & Wallets
 22c4213b-3f66-40ae-a21d-1e909653961e,Short dark brown straight wig with natural soft bangs and side bangs ,باروكة قصيرة مستقيمة باللون البني الداكن مع غرة طبيعية ناعمة وغرة جانبية,B0GTN77TP5,890.00,Generic,"Hair Extensions, Wigs & Accessories"
-22c78aa6-9306-4c52-a00c-2a26e2c81ed4,Anua Rice Ceramide Rice Enzyme Brightening Cleansing Powder 40g,مسحوق تنظيف وتفتيح البشرة أنوا رايس سيراميد أرز إنزيم 40 جرام,BR-AN390ST2EBWQDNAFAMZ,1580.00,Anua,Cleansers
+22c78aa6-9306-4c52-a00c-2a26e2c81ed4,Anua Rice Ceramide Rice Enzyme Brightening Cleansing Powder 40g,مسحوق تنظيف وتفتيح البشرة أنوا رايس سيراميد أرز إنزيم 40 جرام,BR-AN390ST2EBWQDNAFAMZ,1270.00,Anua,Cleansers
 22c8c335-463f-4cbc-bdc5-02b44b00f84f,Gold Football Boot Trophy with Black Base – Sports Award,كأس ذهبي على شكل حذاء كرة قدم مع قاعدة سوداء – جائزة رياضية,B0F7TWSGR1,619.00,Generic,Trophies
 22cca948-f606-4d4e-acfe-0c52e4579a4d,Hugo Boss Men's Watch Champion 1513818 - Original,ساعة هوجو بوس رجالي تشامبيون 1513818 - أصلية,1513818,5500.00,HUGO BOSS,Watches Men
 22d1a884-dc9a-4e05-97e5-b6a3ae2678e0,Short bob wig ombre brown blue with side bangs for women.,باروكة قصيرة بقصّة بوب أومبري باللون البني والأزرق مع غرة جانبية – باروكة أنيقة ,B0GT2JS1MF,540.00,Generic,"Hair Extensions, Wigs & Accessories"
@@ -1882,7 +1882,6 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 24146814-aa75-4db0-b1b6-6748aaf99c6b,Scout Metal Scout Pin Multicolored,دبوس كشافة معدني – متعدد الألوان,B0D8L9DVZS,130.00,Generic,Camping and Hiking
 2421206a-81ca-4285-8f40-24be2ffbb951,BLUSH BLOOM INSPIRED BY BURRBURY HER,BLUSH BLOOM مستوحى من BURBERRY HER (EDP),BBIBBB,120.00,Fragrance and Fabric,Fragrance Women
 242457f5-f830-46b4-98ef-51022ad906b7,Rolex Daytona Ghost Bright Black Dial - Master Copy,رولكس دايتونا جوست بميناء أسود لامع - ماستر كوبي,NU4856876351,4500.00,Generic,Watches Men
-242fd0f0-7131-47f3-9610-3cbc9c6e1615,Daniel Klein Women’s Analog Watch 36mm Silver/Gold DK.1.13088-2,ساعة دانييل كلاين نسائية أنالوج 36 مم فضي/ذهبي DK.1.13088-2,MF-8682308046595,3451.00,Daniel Klein,Watches Women
 2434f132-1199-4a9c-98ec-9f009f256d52,Hugo Boss Skymaster Watch For Men 1513836 - Original,ساعة هوجو بوس رجالي Skymaster 1513836 - أصلية,1513836,5500.00,HUGO BOSS,Watches Men
 243f7adf-0472-4ecd-89ac-dd3f06b2c417,Bath & Body Works dream bright fine fragrance mist travel size 75ml,باث آند بودي وركس دريم برايت فاين معطر للجسم، حجم للسفر 75 مل,BR-BA116PF1SNDHVNAFAMZ,610.00,Bath and Body Works,Women Mists
 243ff685-2589-4a02-a05f-9084f57b21b1,"RGB LED Strip 5m Light with Remote Control, Flexible Multicolor",شريط إضاءة LED RGB مرن 5 متر متعدد الألوان مع جهاز تحكم عن بعد,Z14D8CBD460C616797DAAZ,199.02,Generic,Lighting
@@ -1902,7 +1901,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 24741ae2-fe66-4c36-b4a4-d10c160c3b6e," 2-Piece Ceramic Cups Set with Pastel Flowers and Birds, 300 ml", طقم 2 فنجان سيراميك برسومات زهور وطيور باستيل، سعة 300 مل,z3ea31e75c49ceeb2c332z,349.00,Generic,Cup
 24775064-0360-471b-92d9-34993f9df554,Tail Feather Metal Woggle Scout Multicolored,حلقة منديل كشافة معدنية بريشة الذيل – متعددة الألوان,B0D8LHXGFY,150.00,Generic,Camping and Hiking
 247a35f6-aa6b-4ff8-9ff4-c0ec3484fe8d,"Muyan Moving Sand Art Picture - 7 Inch Round 3D Deep Sea, Black",لوحة رمل متحرك فنية Muyan - 7 بوصة، دائرية ثلاثية الأبعاد، أسود,EG-B08SVQ9D49,380.00,Generic,Home decor Others
-247e5f5e-1e7c-4fc8-80cb-29dcb89a5b2c,Tenzero Balancing Cleansing Foam with Green Tea 100ml,غسول الوجه الرغوي تينزيرو بالشاي الأخضر 100 مل,TE409ST28T4KZNAFAMZ,295.00,TENZERO,Cleansers
+247e5f5e-1e7c-4fc8-80cb-29dcb89a5b2c,Tenzero Balancing Cleansing Foam with Green Tea 100ml,غسول الوجه الرغوي تينزيرو بالشاي الأخضر 100 مل,TE409ST28T4KZNAFAMZ,260.00,TENZERO,Cleansers
 2486566a-ccb4-4b3d-aafd-f3ab4b8fd309,Medium length brown wavy wig with bangs on the forehead,باروكة بنية مموجة متوسطة الطول مع بغرة على الجبهة,GE810ST2HSBM3NAFAMZ,670.00,Generic,"Hair Extensions, Wigs & Accessories"
 2489c409-bb6b-4fd9-8bc4-a1030d588375,IBRAQ Musk Al Fajr Eau de Parfum 75ml,عطر إبراق مسك الفجر أو دي بارفان 75 مل,IB520PF350J0BNAFAMZ,1270.00,IBRAQ,Fragrance Women
 248b9dba-b061-4662-b67a-c20eadda466b,Carmex fresh cherry lip balm SPF15 sun screen 10g,مرطب شفاه كارمكس بنكهة الكرز المنعش مع عامل حماية من الشمس SPF15، 10 غرام,BR-CA391ST1RWO8BNAFAMZ,239.00,Carmex,Lip Care
@@ -1943,7 +1942,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 253697eb-87db-4a7a-8cbe-8df8a41aac4b,Original Guess Men Watch Continental GW0260G2,ساعة جيس كونتيننتال رجالي موديل GW0260G2 - أوريجينال 100%,GW0260G2,4900.00,Generic,Watches Men
 25386247-50a1-4493-b973-c32b09de72aa,DILLARDS Long Straight Synthetic Wig 60 cm Size S (B091Ckywq2),باروكة شعر نسائي طويل مفرود من DILLARDS – 60 سم (مقاس S),B0FXBQ8G23,325.00,Generic,"Hair Extensions, Wigs & Accessories"
 253ed637-1cdd-4859-b9f8-48d0b0eb0b4a,Royal Sip Cup 3 Cups,كوب رويال سيب,2-13-100-3794,325.00,Generic,Mugs
-253f1072-ae8c-4561-a3e4-e797720b0c09,Bath & Body Works Coconut Candy Apple Body Mist 236ml,معطر جسم برائحة جوز الهند والتفاح والحلوى من باث آند بودي وركس، 236 مل,BR-BA116PF338L84NAFAMZ,890.00,Bath and Body Works,Women Mists
+253f1072-ae8c-4561-a3e4-e797720b0c09,Bath & Body Works Coconut Candy Apple Body Mist 236ml,معطر جسم برائحة جوز الهند والتفاح والحلوى من باث آند بودي وركس، 236 مل,BR-BA116PF338L84NAFAMZ,860.00,Bath and Body Works,Women Mists
 25440f4b-f618-4189-a4b5-0e5a907894cf,LONG HAIR BLONDE COLOR AND GREY MEDIUM CUT ACCEPT MULTIPLE COLOR COUPON CAN WASH,شعر طويل أشقر اللون ورمادي قصة متوسطة نقبل قسيمة ألوان متعددة يمكن غسله وكيّه وت,WS-B0DCK5TBL7,485.00,Generic,"Hair Extensions, Wigs & Accessories"
 254594f2-84d3-40ae-867d-db9e51ac7b9e,DILLARDS Long Wavy Clip-In Hair Extension Burgundy Brown 5 Clips,وصلة شعر نسائي طويل مموج من DILLARDS – بني خمري 5 مشابك,B0FXBM1MLL,325.00,Generic,"Hair Extensions, Wigs & Accessories"
 25492723-621c-417e-98d2-eeb527d52149,Womens two-piece printed cotton pajama set.,بيجامة نسائية قطعتين قطن مطبوع,1005FL,543.00,Generic,Pajamas
@@ -2013,7 +2012,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 265cd949-9e72-47cb-b242-7361e148b8c8,Bath & Body Works Champagne Toast Body Cream 70g,كريم الجسم شامبين توست من باث آند بودي ووركس 70 جم,BA116ST36NIDZNAFAMZ,370.00,Bath and Body Works,Womens Body Moisturizers
 265fe9e5-99a5-496f-a6d7-37b37b71ad7e,Ultra Fine Continuous Spray Bottle 150ml,زجاجة بخاخ رذاذ مستمر فائق النعومة 150 مل,B08X7G4WHX,199.00,Generic,Water Dispenser
 266643f8-0970-4d7e-ab5c-dc39e2f8b658,DILLARDS fashion brown long straight synthetic hair extensions,إضافات شعر صناعي مستقيم طويل باللون البني من DILLARDS، بتصميم عصري أنيق,B0FXBQ9V84,299.00,Generic,"Hair Extensions, Wigs & Accessories"
-26673653-6b35-42c9-9fc7-7d2d355d76c7,SKIN1004 Madagascar Centella Tea-Trica Relief Ampoule 100ml,أمبول تي تريكا المهدئ بخلاصة سنتيلا مدغشقر من سكين 1004 بحجم 100 مل,SK324ST32HOS9NAFAMZ,1220.00,SKIN1004,Serums
+26673653-6b35-42c9-9fc7-7d2d355d76c7,SKIN1004 Madagascar Centella Tea-Trica Relief Ampoule 100ml,أمبول تي تريكا المهدئ بخلاصة سنتيلا مدغشقر من سكين 1004 بحجم 100 مل,SK324ST32HOS9NAFAMZ,1190.00,SKIN1004,Serums
 2667705d-1c39-4fc0-b124-fe577654bf13,Amaran EDP Shurooq For Women 100ml,أماران – عطر EDP شروق للنساء 100 مل,ZAWY-8008,555.00,Generic,Fragrance Women
 266d7cef-8a2f-4508-a504-1d568a00d0c7,"Full face mask for bikers , black",قناع كامل للوجه لراكبي الدراجات النارية، أسود,KZ-B091J723SF,142.00,Generic,Hats & Masks
 26730ac1-eac0-4df4-be04-098991f3e5c9,STRAPLESS TOP & FITTED STRAIGHT LEG TROUSERS,بلوزة بدون حمالات وسروال مستقيم ملائم,N-STRAPLESS-TOP-FITTED-STRAIGHT-LEG-TROUSERS-2,1845.00,Generic,Women's Suiting & Blazers
@@ -2037,7 +2036,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 26c6543e-11bc-4e47-8244-08c897004a03,SYZ SY-018B 6-Person Tourism & Leisure Tent – 2.2 × 2.5 × 1.5 m,خيمة سياحية وترفيهية SYZ SY-018B لـ6 أشخاص – 2.2 × 2.5 × 1.5 متر,B07R98YB4Q,1390.00,Generic,Camping and Hiking
 26c6c7a5-b5a2-4ce0-b4f6-b9efcbd483d7,Unicorn Hair Mask,قناع الشعر يونيكورن,FL-UNICORN-HAIR-MASK,400.00,Flamingo,Hair & Scalp Treatments
 26cf77ff-b03e-404e-a4f7-bd8c81de681c,BEIGE PLEATED WIDE-LEG PANTS,بنطلون واسع الساق بتصميم مطوي باللون البيج,N-BEIGE-PLEATED-WIDE-LEG-PANTS-1,1260.00,Generic,Women Pants
-26d0beed-f7da-4e2c-b1a4-6b726a6429f1,Bath & Body Works Japanese Cherry Blossom Whipped Body Butter 185g,زبدة الجسم المخفوقة بالكرز الياباني من باث آند بودي ووركس 185 جم,BA116ST2MZI47NAFAMZ,770.00,Bath and Body Works,Womens Body Moisturizers
+26d0beed-f7da-4e2c-b1a4-6b726a6429f1,Bath & Body Works Japanese Cherry Blossom Whipped Body Butter 185g,زبدة الجسم المخفوقة بالكرز الياباني من باث آند بودي ووركس 185 جم,BA116ST2MZI47NAFAMZ,740.00,Bath and Body Works,Womens Body Moisturizers
 26d1ad2c-a72d-4da1-bc69-1d69c9fb1cfd,Enchanteur Romantic Perfumed Talc 125g,بودرة جسم معطرة إنشانتيه رومانتيك 125 جم,EN204ST2N1ONZNAFAMZ,190.00,Enchanteur,Women Deodorants & Antiperspirant
 26d85869-3cfc-488e-8fc8-64d87fe303c9,HJB VISSO Astronaut Star Projector Night Light with Remote & Timer,مصباح عرض النجوم على شكل رائد فضاء من HJB VISSO مع ريموت ومؤقت,B09PN1KZKF,512.00,Generic,Lighting
 26de2af8-6463-418b-bbca-ee272373a9f8,"A Set Of Oils, Salts, Spices , 5 Pieces, Complete With Glass",مجموعة زيوت وأملاح وتوابل، 5 قطع، كاملة مع كأس,NS-GE810HA08WKVUNAFAMZ,250.00,Generic,Food Containers
@@ -2067,11 +2066,11 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 273a5eaf-8024-4eea-a8d0-c22d4b631438,DKHOON EMIRATES Dkhoon Rose Eau de Parfum 100ml,عطر دخون الإمارات دخون روز 100 مل,DK431PF1TCTKRNAFAMZ,2410.00,DKHOON EMIRATES,Fragrance Women
 273be589-2b5b-472d-b152-a7b16d4fc2d8,Bath & Body Works Coco Shea Rich Moisture Hand Cream 29ml,كريم اليدين المرطب كوكو شيا من Bath & Body Works 29 مل,BA116ST378J97NAFAMZ,410.00,Bath and Body Works,"Hand Sanitizer , Wash & care"
 273cc46e-a8b6-4653-ad6c-79618a7ca40b,3W CLINIC White Truffle Cleansing Foam 100ml,فوم تنظيف الكمأة البيضاء 3W CLINIC – 100 مل,BIRNDA1,320.00,3w clinic,Facial cleansers
-27417330-f662-4143-a7f2-6bcd545bac92,Tenzero Snail Balancing Foam Cleanser 100ml,غسول الوجه الرغوي تينزيرو بخلاصة مخاط الحلزون 100 مل,TE409ST2T3MCFNAFAMZ,305.00,TENZERO,Cleansers
+27417330-f662-4143-a7f2-6bcd545bac92,Tenzero Snail Balancing Foam Cleanser 100ml,غسول الوجه الرغوي تينزيرو بخلاصة مخاط الحلزون 100 مل,TE409ST2T3MCFNAFAMZ,265.00,TENZERO,Cleansers
 27444a74-91a3-4194-932c-657a65ea762a,Bath & Body Works Gingham Gorgeous Body Cream 226g,كريم الجسم باث آند بودي وركس جينجهام جورجس 226 جم,BR-BA116ST2VI4FNNAFAMZ,720.00,Bath and Body Works,Womens Body Moisturizers
 2752bc41-6701-4e55-a7c6-586af2c7685c,Zulay Kitchen Classic Stovetop Espresso Maker for Great Flavored Strong Espresso,ماكينة تحضير الاسبريسو الكلاسيكية على الموقد من زولاي كيتشن لتحضير قهوة قوية ذات,EG-B08PL1SLWZ,499.00,Generic,"Coffee, Tea & Espresso"
 276046f1-6029-42c2-8e72-672544d54f31,Arm & Hammer Essentials Coconut Geranium Aluminum-Free Deodorant Stick ,مزيل عرق أرم آند هامر إسينشالز برائحة جوز الهند والجرانيوم ,AR015ST2QTV1TNAFAMZ,350.00,Arm and Hammer,Women Deodorants & Antiperspirant
-2760b9c2-e01a-4f22-9544-91c42b2766f2,Bath & Body Works Bath & Body Works Sweet B Body Mist by Bath and Body Works for,بخاخ الجسم سويت بي من باث آند بودي ووركس - 236 مل,BR-BA116PF0GUEFFNAFAMZ,890.00,Bath and Body Works,Women Mists
+2760b9c2-e01a-4f22-9544-91c42b2766f2,Bath & Body Works Bath & Body Works Sweet B Body Mist by Bath and Body Works for,بخاخ الجسم سويت بي من باث آند بودي ووركس - 236 مل,BR-BA116PF0GUEFFNAFAMZ,840.00,Bath and Body Works,Women Mists
 276986f5-5bb1-4173-956f-fff31e7cac63,Standard GM-08 Gaming Headphone - Black,سماعات الألعاب GM-08 - سوداء,st-st836ea2165x0nafamz,1155.00,ST Standard,Headset
 276a6e9e-9037-4518-be55-6d2e95ceec5b,Lace Babydoll Lingerie,لانجيرى بيبى دول من الدانتيل,1198FL,443.00,Generic,"Nightwear, Lingerie & Underwear"
 27703003-fd70-42ee-a89d-dadc3d266495,VGR V-030 Professional Fast Charging Hair Clipper Silver/Black 15x4.5x4cm,مكن حلاقه شعر احترافي سريع الشحن V-030 فضي/أسود 15x4.5x4 سم,ab-n43309244a,360.00,VGR,Mens Shaving & Hair Removal
@@ -2137,7 +2136,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 2851ba6c-71d8-4a85-8efb-53bbb96e2715,Heat Shrink Cable Kit - 530 PCs,مجموعة كابلات الانكماش الحراري - 530 قطعة,KZ-B091CV3GJT,400.00,Generic,Tools & Equipment
 28539171-3247-4e31-b48f-f662bca110a5,Stainless Steel Knife Sharpener with Non-Slip Handle 3-Slot ,مسن سكاكين من الستانلس ستيل بثلاث خانات ومقبض مضاد للانزلاق,JP-GE810HA27ZSH6NAFAMZ,199.00,Generic,Knife Sharpener & Knife
 285493bd-7f25-4d3b-9d38-98cf7bbf366d,just like,مثلما,DW-110010015,215.00,Generic,Office Products
-28620f03-f6ee-40d2-a201-66a89c1ec508,TENZERO Green Caviar Extra Capsule Cream 50g,كريم TENZERO جرين كافيار إكسترا كبسول 50 جم,TE409ST2AC351NAFAMZ,620.00,TENZERO,Face
+28620f03-f6ee-40d2-a201-66a89c1ec508,TENZERO Green Caviar Extra Capsule Cream 50g,كريم TENZERO جرين كافيار إكسترا كبسول 50 جم,TE409ST2AC351NAFAMZ,590.00,TENZERO,Face
 2869bec9-2c3e-4dd7-9d2c-760a1d834bf0,Tommy Hilfiger Ladies Watch Emery 1782349 - Original,ساعة تومي هيلفيغر إيمري نسائية 1782349 أوريجينال,1782349,3900.00,Tommy Hilfiger,Watches Women
 286ef6c6-386a-4393-b9c8-6d12af12ea88,Sokany Rechargeable Electric Coffee Frother – Foam Maker,مضرب قهوة كهربائي قابل للشحن من سوكاني لصنع الفوم والرغوة,JP-SO316HA0J43HYNAFAMZ,350.00,Sokany,"Coffee, Tea & Espresso"
 28745dab-1486-4e4f-9e52-368d6a2b6309,"Forearm Exerciser, Wrist And Arm Enhancer - Strength Training Tool",أداة تقوية الساعدين، معزز المعصم والذراع، أداة تطوير القوة والتدريب في المنزل,100507,373.00,Generic,Exercise & Fitness Accessories
@@ -2155,7 +2154,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 28c0750f-849b-4592-84aa-671de9695676,Emporio Armani Men Watch AR1895 - Original,ساعة إمبريو أرماني رجالي AR1895 - أصلية.,AR1895,5500.00,Emporio Armani,Watches Men
 28c7c958-4a22-4e82-96f2-5775b4387cb2,Vaseline Glazed & Glisten Sunlit Glow Body Gel Oil 200ml,جل زيت الجسم فازلين Glazed & Glisten Sunlit Glow 200 مل,VA850ST2OHPCXNAFAMZ,560.00,Vaseline,Skin Care
 28cf5b32-2a51-490a-941c-96f292fc305d,Original Hugo Boss Watch Hero Sport 1513754,ساعة هوجو بوس هيرو سبورت 1513754 - أصلية,1513754,5500.00,HUGO BOSS,Watches Men
-28daf4cc-9c8a-44e3-bacc-34af746d3938,Bath & Body Works Happy Birthday Travel Size Shower Gel 88ml,جل الاستحمام هابي بيرث داي بحجم السفر من Bath & Body Works 88 مل,BA116ST1QGO9RNAFAMZ,390.00,Bath and Body Works,Womens Body Wash & Soaps
+28daf4cc-9c8a-44e3-bacc-34af746d3938,Bath & Body Works Happy Birthday Travel Size Shower Gel 88ml,جل الاستحمام هابي بيرث داي بحجم السفر من Bath & Body Works 88 مل,BA116ST1QGO9RNAFAMZ,360.00,Bath and Body Works,Womens Body Wash & Soaps
 28dfb986-4c19-41e3-b2d9-1d8501225af8,EGA 85L Desert Air Cooler Model ESK85LM,مبرد هواء صحراوي EGA سعه 85 لتر موديل اسكيمو ESK85LM,ST-B0DBQ5STQ5,5499.00,Generic,Air Conditioners
 28e1a244-5a73-4413-8a18-43d860a40f96,DILLARDS Long Straight Hair Extension Wig,باروكة إكستنشن شعر طويل ستريت – DILLARDS,B0FXBNK3YK,310.00,Generic,"Hair Extensions, Wigs & Accessories"
 28e5d720-3a23-4c25-b32e-d52c3c42947d,"Generic Face Masks - Blue, 50 Pieces",أقنعة وجه عامة - أزرق، 50 قطعة,KZ-B08YNM5N8N,211.00,Generic,Masks
@@ -2199,7 +2198,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 298a92cc-f643-4e55-916b-f9155580da4c,Flamingo Sugar Scrub,مقشر السكر بنكهة الفلامنجو,FL-SUGAR-SCRUB-500GM,400.00,Flamingo,Body Care & Scrub
 298edbaf-d668-44ff-8817-af098bccdc0c,Reef 33 Eau De Perfume 100ml,عطر ريف 33 أو دو برفان 100 مل,RE976PF1QZX8ZNAFAMZ,2295.00,Reef,Fragrance Men
 299e5cf5-87e5-4bdb-93f1-5bbfa110de15,Lattafa Yara Elixir Eau de Parfum 100ml,عطر لطافة يارا إليكسير أو دو بارفيوم 100 مل,LA924PF2NUHS3NAFAMZ,1150.00,Lattafa,Fragrance Women
-299f05f7-a323-4aac-bbe2-e1f22d79b9ef,Beesline Shimmery Strawberry Lip Care - 4g,بيزلين مرطب شفاه لامع بالفراولة - 4 جرام,br-ge810hb1ja50bnafamz,215.00,Beesline,Lip Care
+299f05f7-a323-4aac-bbe2-e1f22d79b9ef,Beesline Shimmery Strawberry Lip Care - 4g,بيزلين مرطب شفاه لامع بالفراولة - 4 جرام,br-ge810hb1ja50bnafamz,195.00,Beesline,Lip Care
 29aae166-a5a0-448b-bb4f-fcd9df40d242,Mini Donut Maker – 7 Mini Donuts,ماكينة دونتس ميني لتحضير 7 قطع دونتس صغيرة,JP-GE810HA2F0QMNNAFAMZ,899.00,Generic,Toasters & Sandwich-Waffle Maker
 29b7baa1-4376-4098-821b-e2576df8f4ab,Tommy Hilfiger Watch For Women 1782541 - Original,ساعة تومي هيلفيغر نسائية 1782541 أوريجينال,1782541,3900.00,Tommy Hilfiger,Watches Women
 29b89a77-c470-4276-9acb-55459796b426,Fossil for men,فوسيل رجالي,EW23337913,4900.00,Generic,Watches Men
@@ -2360,7 +2359,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 2c8dba45-e66c-457f-bdcd-5ee950d7b99d,Original Hugo Boss Watch Navigator 1513496,ساعة هوجو بوس رجالي 1513510 - أصلية,1513496,5500.00,HUGO BOSS,Watches Men
 2c937fb4-9d4a-4a83-ba47-bd5ff513cd6b,Guess Watch For men Original,ساعة جيس رجالي - أصلية,PA284766618,4900.00,Generic,Watches Men
 2c979c28-5a8f-4a02-b628-437854dff14b,SheaMoisture Coconut & Hibiscus Illuminating Body Butter 326g,زبدة الجسم المضيئة بجوز الهند والكركديه من شيا مويستشر 326 جم,SH935ST2I0M2JNAFAMZ,1260.00,Shea Moisture,Womens Body Wash & Soaps
-2c9e215a-2772-4b84-b52b-5e1b6071ab9a,Bath And Body Works Sunset Glow Moisturizing Body Lotion - 236 Ml,كريم مرطب للجسم من باث آند بودي ووركس برائحة غروب الشمس 236 مل,BR-BA591ST190IH5NAFAMZ,910.00,Bath and Body Works,Women Lotions
+2c9e215a-2772-4b84-b52b-5e1b6071ab9a,Bath And Body Works Sunset Glow Moisturizing Body Lotion - 236 Ml,كريم مرطب للجسم من باث آند بودي ووركس برائحة غروب الشمس 236 مل,BR-BA591ST190IH5NAFAMZ,880.00,Bath and Body Works,Women Lotions
 2c9f1817-2b93-44cf-b618-0602f3cf85d4,"Professional swimming goggles for fitness, with anti-fog, leakage, and UV ",نظارات سباحة احترافية للياقة البدنية مزودة بحماية من الضباب والتسرب ,B0D9QT9SXQ,419.00,Generic,Exercise & Fitness Accessories
 2ca12ceb-45cd-48c8-a2f5-9f7b9900509f,Digital Display Electronic Alarm Clock White,ساعة منبّه إلكترونية بشاشة عرض رقمية باللون الأبيض,ab-n13262749a,174.00,Generic,Alarm & Wall Clocks
 2cacee97-6331-4ecc-a981-79e69addb145,Lotus Lavender oil 125-ml,لوتس زيت اللافندر,LO-LOTUS-LAVENDER-OIL,315.00,Lotus,Serums
@@ -2453,9 +2452,9 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 2e479b64-7092-4e7d-ab63-97bf67ca2bfa,Lattafa Ana Abiyedh Eau De Perfume 60ml,لطافة ماء عطر أنا أبيض 60ملليلتر,BR-LA924PF2BVH2ZNAFAMZ,885.00,Lattafa,Fragrance Unisex
 2e56fb10-057b-41d4-9bf3-47894cf89d92,Ariston Built-in Gas Oven - GGSM 53 IX A 30,فرن أريستون بلت إن غاز - GGSM 53 IX A 30,1MAROVBIGGSM53IXT098,42399.00,Ariston,Build-in Ovens
 2e57f3e0-568e-423d-8dbd-82903a4312f7,Volkswagen car key ring,حلقة مفاتيح سيارة فولكس فاجن,TM-GE810OT04MAW2NAFAMZ,131.00,Generic,Car Care & Accessories
-2e5bef60-aa64-4b4a-bbaf-121b70e00b91,Al Majed Oud Ebarat Samiah Eau de Parfum 75ml,الماجد للعود عطر إبارات سامية 75 مل,AL137PF35SUX9NAFAMZ,3000.00,Al Majed Oud,Fragrance Unisex
+2e5bef60-aa64-4b4a-bbaf-121b70e00b91,Al Majed Oud Ebarat Samiah Eau de Parfum 75ml,الماجد للعود عطر إبارات سامية 75 مل,AL137PF35SUX9NAFAMZ,2970.00,Al Majed Oud,Fragrance Unisex
 2e5d42f9-c41b-4b51-8d69-d26814d4be72,Vacheron Constanti,فاشرون كونستانتين,CR44669092,7500.00,Generic,Watches Men
-2e746dc6-414a-4cfe-9c78-72a23ee51ddb,Bath & Body Works Gingham Fresh Body Lotion 236ml,لوشن الجسم جينغهام فريش من باث آند بودي ووركس 236 مل,BA116ST2RB8YVNAFAMZ,655.00,Bath and Body Works,Women Lotions
+2e746dc6-414a-4cfe-9c78-72a23ee51ddb,Bath & Body Works Gingham Fresh Body Lotion 236ml,لوشن الجسم جينغهام فريش من باث آند بودي ووركس 236 مل,BA116ST2RB8YVNAFAMZ,690.00,Bath and Body Works,Women Lotions
 2e784f5e-99d1-46b0-b07b-0d4ddd810659,DILLARDS Long Straight Red Wig for Cosplay & Halloween,باروكة شعر نسائي طويل مفرود من DILLARDS – أحمر للحفلات والهالوين,B0FXBPSW9Q,590.00,Generic,"Hair Extensions, Wigs & Accessories"
 2e94e861-5a5b-4f5f-b8c0-aff18af239ad,Fossil for men,فوسيل رجالي,ST4706423,4900.00,Generic,Watches Men
 2e95c9f7-bc6c-4f37-af15-efaba19c86c2,Minimalist Tripod Lamp,مصباح ثلاثي القوائم بسيط,15-27-15-9749,695.00,Home pro,Lighting
@@ -2611,7 +2610,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 3137c126-ad97-438d-b5ab-d9e38503c1cc,Water Bottle with Leak Proof Straw Fitness Sports Water Bottle with Handle ,زجاجة مياه مع زجاجة مياه رياضية للياقة البدنية مقاومة للتسرب مع مقبض، زجاجة شرب ,100508,748.00,Generic,Flasks Water
 3139495e-a5b4-4799-aa2e-6453616a7213,3D Saturn Galaxy Crystal Ball LED Night Light,مصباح ليلي LED بكرة كريستال ثلاثية الأبعاد بتصميم كوكب زحل,B0CF9SSKS3,380.00,Generic,Lighting
 3145b56f-6999-4c65-9ad4-f2b8aa228371,Michael Kors Womens Watch MK7230,ساعة مايكل كورس للنساء MK7230,MK7230,5500.00,Generic,Watches Women
-31466464-1162-428f-bd4b-77bd5f02eb0f,Dr Elvish yuja c-booster cleanser 200ml,منظف دكتور إلفيش يوجا سي-بوستر 200 مل,BR-BR669ST2NB2IRNAFAMZ,220.00,Dr Elvish,Cleansers
+31466464-1162-428f-bd4b-77bd5f02eb0f,Dr Elvish yuja c-booster cleanser 200ml,منظف دكتور إلفيش يوجا سي-بوستر 200 مل,BR-BR669ST2NB2IRNAFAMZ,190.00,Dr Elvish,Cleansers
 3150a90b-9ca0-4e96-b265-a459f8c6e314,Balea Sensitive Care Deodorant Roll-On 50ml,مزيل عرق رول أون باليا للعناية بالبشرة الحساسة 50 مل,BA683ST35CYTZNAFAMZ,180.00,Balea,Women Deodorants & Antiperspirant
 31543039-8d98-485c-a9ad-1de9ae72eb7c,Original Tommy Hilfiger Watch Larson1791917,ساعة تومي هيلفيغر لارسون 1791917 - أصلية,1791917,3900.00,Tommy Hilfiger,Watches Men
 3156c3d4-c257-402d-862e-c2d501ff5653,Emporio Armani Men's Watch - AR11348 - Orignal,ساعة إمبوريو أرماني رجالي AR11348 - أوريجينال,AR11348,5500.00,Emporio Armani,Watches Men
@@ -2637,7 +2636,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 31b0031f-60b0-4cab-ad2c-320b0669dd5f,Concrete pendant code649,قلادة خرسانية الرمز 649,JO-649,1350.00,Joky Lights,Lighting
 31b2755a-6897-4f24-a843-6ea7edc77536,Advanced clinicals Vitamin C Anti-aging Serum For Dark Spots - 52 Ml,سيروم فيتامين C المضاد للشيخوخة للبقع الداكنة - 52 مل,BR-AD587ST1EFRCRNAFAMZ,990.00,Advanced clinicals,Serums
 31c98c5a-09e2-4dba-a831-721ac90efd78,Loneliness SafeZone Notebook Wired/HardCover,الوحدة دفتر ملاحظات SafeZone مربوط / غلاف صلب,DW-100090008,210.00,Generic,Office Products
-31c995dd-1705-4fb0-a4ee-d807fcea9e4e,Aloe Vera Care Long Lasting Nutritious Lip Balm - 3 Pcs,مرطب شفاه مغذي طويل الأمد بخلاصة الصبار - 3 قطع,BR-AL681HB0BJRTQNAFAMZ,135.00,Generic,Lip Care
+31c995dd-1705-4fb0-a4ee-d807fcea9e4e,Aloe Vera Care Long Lasting Nutritious Lip Balm - 3 Pcs,مرطب شفاه مغذي طويل الأمد بخلاصة الصبار - 3 قطع,BR-AL681HB0BJRTQNAFAMZ,105.00,Generic,Lip Care
 31ca7beb-f100-4dce-ad9b-e06c4f169e37,Michael Kors Watch For Women MK6659,ساعة مايكل كورس النسائية MK6659 - أوريجينال,MK6659,5500.00,Generic,Watches Women
 31cc7ae8-75c4-42b0-9963-dd4ad89e1581,Quartz Facial Massager – Black,مدلك للوجه من الكوارتز – أسود,B0CY2WDD7X,249.00,Generic,Massage & Relaxation
 31dba813-1e7b-44ed-8fc1-199402b99e56,Baonmy Cycling Scarf UV Dust Protection Face Cover Breathable Elastic Camo Neck,وشاح ركوب الدراجات من باونمي، غطاء للوجه، واقي من الأشعة فوق البنفسجية والغبار،,KZ-B086WSHFVF,165.00,Generic,Hats & Masks
@@ -2674,7 +2673,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 328da9fe-5df5-475a-af73-0ad8b974c50c,Orgakera Cream Bronzage,اورجاكيرا كريم للون البرونزي,LO-ORGAKERA-LOTION-BRONZAGE,252.00,Lotus,Sunscreen
 328df67e-75f6-4478-8025-0c93b570a0d7,FG Shirt Neck Shirts For Women,قمصان بياقة قميص للنساء من اف جي,B092PJXHJY,193.00,FG,Womens Clothing
 329d861a-f3de-4074-b4bb-726eddbfa102,"Girls Pink Sport T-Shirt Breathable, Lightweight Design",تيشيرت رياضي وردي نص كم للبنات ملابس تمرين احترافية من أنجا سبورتس وير,AJ-GENRAL-T-SHIRT-0147-GR-5,375.00,Anja sports,Girls Activewear
-329f121b-e851-48b2-a18c-9bf6458456a5,Victorias Secret bomb shell oud body lotion 250ml,لوشن الجسم برائحة العود من فيكتوريا سيكريت، 250 مل,BR-VI524ST2N9ZGMNAFAMZ,1510.00,Victoria's Secret,Women Lotions
+329f121b-e851-48b2-a18c-9bf6458456a5,Victorias Secret bomb shell oud body lotion 250ml,لوشن الجسم برائحة العود من فيكتوريا سيكريت، 250 مل,BR-VI524ST2N9ZGMNAFAMZ,1480.00,Victoria's Secret,Women Lotions
 32a24dde-101d-4316-a003-27016e0c2236,"Rechargeable Solar LED Camping Lantern – Cone Design, USB Type-C",مصباح تخييم LED قابل للشحن بالطاقة الشمسية وUSB – تصميم مخروطي,Z3F1E4B7A0E8C6885C4D2Z,134.00,Generic,Camping and Hiking
 32a6649c-5985-4934-90e0-b00cd9afe92c,Chandeliers Movable Beam 8 Castban - Black Gold Code442,ثريات متحركة 8 أعمدة كاستبان - أسود ذهبي كود 442,JO-442,1155.00,Joky Lights,Lighting
 32ab599b-cf54-4493-b233-8429ed1b997a,Arabiyat Malikat Al Hub Gold Eau de Parfum 100ml,عربيات ملكة الحب جولد أو دو بارفان 100 مل,AR613PF1U2BSLNAFAMZ,770.00,Arabiyat,Fragrance Unisex
@@ -2686,7 +2685,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 32c8af4b-1f2d-4d99-b792-aaeb16bc6d39,Blob Argan Oil Conditioner 850ml,بلوب بلسم زيت الأركان - 850 مل,FS-BL006ST0BQBU7NAFAMZ,200.00,Blob,Women Shampoo & Conditioner
 32d35244-5085-4dee-b9af-2eefd5777c72,Nahna Wel Qamar Geran Pocket Notebook,دفتر جيب نحن والقمر جيران,DW-100070004,210.00,Generic,Office Products
 32db0c1b-8248-4f67-a35b-5a5f8e87e2db,Motorcycle skull mask dust-proof for motorcycle,قناع جمجمة دراجة نارية مقاوم للغبار للدراجات النارية,KZ-B091CZ6HW5,166.00,Generic,Hats & Masks
-32dbf19f-dd3a-4436-ab30-dffea3a9d3c5,Tenzero Microbiome Signature Nourishing Cream 50ml,تينزيرو كريم مغذي بالبروبيوتيك 50 مل,TE409ST2D9ROXNAFAMZ,540.00,TENZERO,Moisturizers
+32dbf19f-dd3a-4436-ab30-dffea3a9d3c5,Tenzero Microbiome Signature Nourishing Cream 50ml,تينزيرو كريم مغذي بالبروبيوتيك 50 مل,TE409ST2D9ROXNAFAMZ,475.00,TENZERO,Moisturizers
 32e2b681-9825-4ac2-95af-ce90cfd06c8f,Long open black blazer,بلايزر طويل مفتوح باللون الأسود,WD-GE810MW308W8ZNAFAMZ-4,263.00,Generic,Women's Suiting & Blazers
 32e51311-f5fc-47a3-8f89-9ded83b07150,Lattafa Gentle Velvet Rose For Women - Eau de Parfum - 100 ml,عطر لاثا فا فلفيت روز للنساء - أو دو برفان - 100 مل,BR-LA924PF0DIRV1NAFAMZ,1030.00,Lattafa,Fragrance Women
 32e523e2-1801-4d90-9c81-f46db9c26b62,"Electric Arc Lighter – Flameless Windproof USB Rechargeable, Gold",ولاعة قوس كهربائي – بدون لهب، مقاومة للرياح، قابلة للشحن عبر USB، ذهبي,B07NDRGJG2,199.00,Generic,Kitchen Gadgets
@@ -2708,7 +2707,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 332621a0-2231-4956-ab5e-67b691ed33d7,Lattafa mohra silky rose eau de perfume 100ml,لطافة مهرا ماء الورد الحريري برائحة 100 مل,BR-LA924PF28WOK7NAFAMZ,903.00,Lattafa,Fragrance Women
 332e25ce-f43c-4c29-8d0b-6f0e4e434c34,Prive Just WOW - Body Mist - For Women - 250ml,بريفي جست WOW – سبراي للجسم للنساء – 250 مل,ZAWY-8296V6,125.00,Generic,Womens Bath & Body
 332f489c-fc1f-4bdb-a4ab-ff871de28758,Tommy Hilfiger watch for Women 1782020 - Original,ساعة تومي هيلفيغر نسائية 1782020 أوريجينال,1782020,3900.00,Tommy Hilfiger,Watches Women
-3332ff85-167f-4bfa-9d77-7fd2b282cb0f,Cosrx Advanced Snail 96 Mucin Power Essence 100ml,خلاصة الحلزون 96 المخاطية المتقدمة من كوسركس 100 مل,BR-BR892ST222AEANAFAMZ,820.00,Cosrx,Moisturizers
+3332ff85-167f-4bfa-9d77-7fd2b282cb0f,Cosrx Advanced Snail 96 Mucin Power Essence 100ml,خلاصة الحلزون 96 المخاطية المتقدمة من كوسركس 100 مل,BR-BR892ST222AEANAFAMZ,790.00,Cosrx,Moisturizers
 33379cab-7eca-41ee-95d4-5c5baa82f48c,Inglot Eyeliner Gel 5.5g,Inglot ايلاينر جل 5.5 جرام,BR-IN730ST0C5H76NAFAMZ,580.00,Inglot,Eyeliner
 3338524a-f488-40e5-b76f-d920d2439b8b,Rossmann ISANA Sensitive Deo Stick 50ml,مزيل العرق ستيك إيزانا للبشرة الحساسة من Rossmann 50 مل,RO834ST31L779NAFAMZ,375.00,Generic,Women Deodorants & Antiperspirant
 3339cb5f-2661-4ba6-8735-ef1a06f30053,Mens fleece hoodie.,هودي رجالي فرو,B0F1DCN452,618.00,Generic,Hoodies
@@ -2717,8 +2716,8 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 334139fc-6703-4d4e-b076-9d70aa25f975,Pair of sandbags for hand and foot weights for leg and gym exercises,زوج من أكياس الرمل لأوزان اليد والقدم لتمارين الساقين والجيم (متعدد الألوان),B0FLBQGCVK,189.00,Generic,Exercise & Fitness Accessories
 3345846c-6591-4a60-9d0e-cd52124464ad,IBRAQ Purple Heart Diamond Eau de Parfum 10ml,عطر إبراق بيربل هارت دايموند 10 مل,IB520PF2WUJ23NAFAMZ,440.00,IBRAQ,Fragrance Women
 334cd8ff-563e-4d05-8ef9-8dc3af01c34f,Soap and Glory Righteous Body Butter Moisturizer - 50mL,مرطب الجسم برايتيوس من سوب آند جلوري - 50 مل,br-so211st15v90znafamz,430.00,Soap and Glory,Moisturizers
-334ce67c-0dc9-4ad9-8c27-58abf6323f03,Arencia Fresh Rosehip Rice Mochi Cleanser 120g,أرينسيا غسول موشي بالأرز والروزهيب 120 جم,AR025ST2J3ZNVNAFAMZ,1270.00,arencia,Cleansers
-334d6f2c-57c9-4db1-b03b-10f6114668ae,Bath And Body Works japanese cherry blossom body cream,كريم الجسم من باث آند بودي وركس برائحة زهر الكرز الياباني,BR-BA591ST2GN7BSNAFAMZ,740.00,Bath and Body Works,Womens Body Moisturizers
+334ce67c-0dc9-4ad9-8c27-58abf6323f03,Arencia Fresh Rosehip Rice Mochi Cleanser 120g,أرينسيا غسول موشي بالأرز والروزهيب 120 جم,AR025ST2J3ZNVNAFAMZ,1240.00,arencia,Cleansers
+334d6f2c-57c9-4db1-b03b-10f6114668ae,Bath And Body Works japanese cherry blossom body cream,كريم الجسم من باث آند بودي وركس برائحة زهر الكرز الياباني,BR-BA591ST2GN7BSNAFAMZ,710.00,Bath and Body Works,Womens Body Moisturizers
 334e3190-0e5a-492d-9b6b-f0a19e024d0e,4300 Fully Automatic Coffee Machine 1.5L,ماكينة قهوة أوتوماتيكية بالكامل 4300 سعة 1.5 لتر,ECO-Z3E75781F5ECF7D8B9D33Z,26500.00,Ecoffee,Coffee Makers
 3356ba7a-dc88-4e1e-9cac-615048094471,Aero Shelf EK1 – Adjustable Monitor Shelf,رف الشاشة القابل للتعديل Aero Shelf EK1,YCUN1JRRRRCBVRKHQFTH,355.00,Ekko Store,3D Monitor Buddies
 33617694-b284-4de9-a05a-945e975b69c1,Easy-to-use hair cake for women that gives you a natural and harmonious look,باروكة سهلة الاستخدام للنساء تمنحك مظهراً طبيعياً ومنسجماً,WS-B0F474D51Y,185.00,Generic,"Hair Extensions, Wigs & Accessories"
@@ -2875,7 +2874,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 362367e5-c591-4215-9c73-234affad27db,Balea 5in1 Protection Anti-Transpirant 50ml,مضاد التعرق باليا 5 في 1 للحماية 50 مل,BA683ST2OPC4BNAFAMZ,185.00,Balea,Women Deodorants & Antiperspirant
 362628ff-c330-40aa-9cad-f797d4556534,Turkish Flat Mop Bucket Set 14L with 3 Compartments & 2 Microfiber Refills,طقم ممسحة فلات مع جردل 14 لتر و3 خانات و2 غيار مايكروفيبر – صناعة تركية,JP-GE810CP1J4TLINAFAMZ,1550.00,Generic,Mops & Buckets
 362b2965-dfb8-4e68-9b59-c38da5920d52,MAISON ALHAMBRA EDP Summer forever for Women 100ml,ميزون الحمراء سامر فوريفر – عطر للنساء – 100 مل,ZAWY-8676,546.00,Maison Alhambra,Fragrance Women
-3637ab30-fe3d-4896-9c04-491ca94786c2,Pink Warm Vanilla Body Mist 250ml,ميست للجسم بنكهة الفانيليا الدافئة – وردي 250 مل,BR-PI399PF381MWRNAFAMZ,860.00,Pink,Women Mists
+3637ab30-fe3d-4896-9c04-491ca94786c2,Pink Warm Vanilla Body Mist 250ml,ميست للجسم بنكهة الفانيليا الدافئة – وردي 250 مل,BR-PI399PF381MWRNAFAMZ,830.00,Pink,Women Mists
 363d9332-66dd-4699-81c4-4db1303e49b7,Happy Home 2-Piece Gold Measuring Spoon Set,طقم ملاعق قياس Happy Home ذهبي بمقبض خشبي - قطعتان,B0DSLCDN8B,260.00,Generic,Tools & Home Improvement
 364115fe-fe71-4303-a882-05c25906ec43,"Sokany Multi Function Pressure Cooker, 6 Liters, 1000Watt, Silver - Sk-2401",طباخ الضغط المتعدد الوظائف من سوكاني، 6 لترات، 1000 واط، فضي - SK-2401,JP-SO316HA1IERA6NAFAMZ,3900.00,Sokany,Pots
 36524ef7-608c-4014-9760-cea2e2037c07,Tommy Hilfiger Original Mens,ساعة تومي هيلفيغر أصلية للرجال - أصلية,DSG234658,3900.00,Tommy Hilfiger,Watches Men
@@ -2890,7 +2889,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 3677ca47-6790-45bc-8591-e25ff13995ce,Grace Retinol Moisturizing Cream 100ml,كريم جريس المرطب بالريتينول 100 مل,GR939ST1SISPXNAFAMZ,660.00,Grace Day,Moisturizers
 367b582f-8a71-4f05-9b15-b9ab4356e043,Revox B77 Caffeine 5% Eye Contour Serum 30ml,سيروم محيط العين بالكافيين 5% من ريفوكس B77 بحجم 30 مل,RE853ST2FR13ZNAFAMZ,740.00,REVOX,Serums
 367e3b54-4da2-4a0f-a31d-dd9e0e9843cb,Long wavy brown layered wig synthetic women’s wig Korean style,باروكة طويلة مموجة باللون البني مع طبقات، باروكة صناعية للنساء بأسلوب كوري,B0GNKJF4Y5,560.00,Generic,"Hair Extensions, Wigs & Accessories"
-36818341-a6fb-4e68-bd72-726b70a35732,Bath & Body Works Butterfly Shower Gel 295ml,جل الاستحمام باترفلاي من باث آند بودي وركس، 295 مل,BR-BA116ST2AUNP3NAFAMZ,610.00,Bath and Body Works,Body Care & Scrub
+36818341-a6fb-4e68-bd72-726b70a35732,Bath & Body Works Butterfly Shower Gel 295ml,جل الاستحمام باترفلاي من باث آند بودي وركس، 295 مل,BR-BA116ST2AUNP3NAFAMZ,580.00,Bath and Body Works,Body Care & Scrub
 369080a9-6211-4469-8d91-70353f8929d5,Emporio Armani Men Watch Diver AR11361 - Original,ساعة إمبوريو أرماني رجالي دايفر AR11361 - أوريجينال,AR11361,5500.00,Emporio Armani,Watches Men
 3691a390-bfe9-49ce-aa48-425c352bb5e6,White Embroidered Balogo World Scout Bandana,منديل كشافة عالمي أبيض مطرز بشعار Balogo,B09GW356RB,150.00,Generic,Camping and Hiking
 36932c19-73dc-4c72-be79-73841e0e0b98,Women's Lace Zipper Hoodie Beige,هودى نسائى بسوستة دانتيل لون بيج,B0BBSZ2PNC,643.00,Generic,Womens Hoodies & Sweatshirts
@@ -3129,7 +3128,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 3b2bcb7b-4450-4716-b255-9ec542065127,"Luxurious Braided Fringe Shawl – 2m x 80cm, Multicolor",شال فاخر بشرّابات مضفّرة – 2 × 0.8 متر، ألوان متعددة,GE810FC35XJ4JNAFAMZ,169.00,Generic,Womens Scarves & Wraps
 3b2e0c0e-efd7-41b9-a676-944662dde322,Emporio Armani Men's Watch - AR11689 - Orignal,ساعة إمبوريو أرماني رجالي AR11689 - أوريجينال,AR11689,5500.00,Emporio Armani,Watches Men
 3b2ecfea-4fd7-4b76-b099-89e8f3b57c70,Boys Black Short Sleeve Sports T-Shirt Breathable Fabric,تيشيرت رياضي أسود بنصف كم للأولاد لكل النشاطات الرياضية بستايل مميز,AJ-GENERAL-T-SHIRT-0145-BR-3,375.00,Anja sports,Boys Activewear
-3b334879-bc6b-4c0b-8eb5-14859c8728fe,Arencia PDRN Booster Shot Face & Eye Moisturizer 30ml,مرطب الوجه والعين أرينسيا PDRN بوستر شوت 30 مل,AR025ST2NYVCBNAFAMZ,970.00,arencia,Eyes care
+3b334879-bc6b-4c0b-8eb5-14859c8728fe,Arencia PDRN Booster Shot Face & Eye Moisturizer 30ml,مرطب الوجه والعين أرينسيا PDRN بوستر شوت 30 مل,AR025ST2NYVCBNAFAMZ,780.00,arencia,Eyes care
 3b371cdb-d2ac-461e-870e-39dff7826204,Tommy Hilfiger Watch 1781746 - Original,Tommy Hilfiger Watch 1781746 - Original,1781746,3900.00,Tommy Hilfiger,Watches Women
 3b41f630-8bff-4989-839f-aac5ae7d6d8a,Osma Paudree F Eau de Parfum 75ml,عطر أوسما بودري إف أو دو بارفان 75 مل,OS843PF2GLB5NNAFAMZ,2320.00,Osma,Fragrance Women
 3b424737-0c87-402c-ae54-3516c59c6419,Tommy Hilfiger Original Mens - 1710588,ساعة تومي هيلفيغر أصلية للرجال 1710588 - أصلية,1710588,3900.00,Tommy Hilfiger,Watches Men
@@ -3137,7 +3136,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 3b431581-bbcf-4da6-a51f-3b0eb25071b8,Chandelier 5 Cubits Code615,ثريا 5 أذرع الرمز 615,JO-615,1350.00,Joky Lights,Lighting
 3b45acf1-cc3a-4879-834a-71f119cb7609,Michael Kors Womens Watch MK3131,ساعة مايكل كورس للنساء MK3131,MK3131,5500.00,Generic,Watches Women
 3b50c925-6a19-4658-9d7a-e5b7d579bdbb,AAone Granite Frypan Forged 20cm,ايه ايه وان مقلاية جرانيت فورجد 20 سم,SMB-7861105253417,401.35,AAone,Pans
-3b51627d-5ab0-495a-bbbf-4053ff4caf82,Nour Room Heater H 306 - 3-Tube Electric Heater,دفاية نور H 306 كهرباء 3 شمعة,MF-6224003762190,617.00,Nour,Heaters
+3b51627d-5ab0-495a-bbbf-4053ff4caf82,Nour Room Heater H 306 - 3-Tube Electric Heater,دفاية نور H 306 كهرباء 3 شمعة,mf-6224003762190,867.00,Nour,Heaters
 3b580b85-d5be-4391-95a6-c2cf8cc8d1c4,Bath & Body Works Coco Paradise Body Lotion 236ml,لوشن الجسم كوكو باراديس من باث آند بودي ووركس 236 مل,BA116ST33TCO7NAFAMZ,680.00,Bath and Body Works,Women Lotions
 3b584299-3287-4bc9-a986-d6ec446c6c05,DILLARDS Seelaugh Long Curly Wig with Bangs – Black 75 cm,باروكة شعر أسود كيرلي طويل مع غرة 75 سم – DILLARDS Seelaugh,B0FXBTQQWH,1100.00,Generic,"Hair Extensions, Wigs & Accessories"
 3b58546a-11a3-42e4-bbfe-7f4fc9b7202a,"Ariston Steam Cure Dryer , 9 kg , Silver - ABMTD9G",مجفف ملابس اريستون ستيم كيور ، سعة 9 كجم ، فضي - ABMTD9G,1MARDRBIABMTD9G0T020,42548.00,Ariston,Washers
@@ -3197,7 +3196,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 3c348a1f-ab1d-49b0-a7a5-680d13897d00,Vaseline Vaseline Serabi Rosie Lip Treatment With Rose Oil And Almond - 20 Gm,فازلين سيرابي روزي مرطب شفاه بزيت الورد واللوز - 20 جم,BR-VA850ST0AL1J6NAFAMZ,187.00,Vaseline,Lip Care
 3c416468-7f46-4223-99fa-973a3aefec19,Dr Elvish Cica Cleansing Balm 100g,بلسم التنظيف سيكا من دكتور إلفيش 100 جم,BR669ST1NTTG5NAFAMZ,350.00,Dr Elvish,Cleansers
 3c54b21f-e7c8-4bff-b0ba-63adc2897f8d,Michael Kors Watch For Women,ساعة مايكل كورس للنساء - أوريجينال,A21197533,5500.00,Generic,Watches Women
-3c5e5e04-53e7-475d-a8d0-3e924476f0a4,"Ariete Plastic Electric Kettle, 1.7 liter, 2200 Watt - White Grey",غلاية كهربائية أرييت بلاستيك 1.7 لتر، 2200 وات – أبيض رمادي,MF-8003705121539,2488.00,Generic,Kettles
+3c5e5e04-53e7-475d-a8d0-3e924476f0a4,"Ariete Plastic Electric Kettle, 1.7 liter, 2200 Watt - White Grey",غلاية كهربائية أرييت بلاستيك 1.7 لتر، 2200 وات – أبيض رمادي,mf-8003705121539,2488.00,Generic,Kettles
 3c5f0e9c-8fb0-4068-ba8e-5d0a38e377d3,Women's Black Cotton Basic Dress,فستان نسائي بيزيك قطن لون اسود,B0F1512LT4,593.00,Generic,Womens Dresses
 3c602c70-0876-4c13-9bdb-a50350d545fb,Adjustable Foldable Workout Bench for Home Gym – Multicolor,بنش تمارين قابل للتعديل والطي للجيم المنزلي – متعدد الألوان,B0GR1LJ4M7,3799.00,Generic,Exercise & Fitness Accessories
 3c61b9be-baf9-45b8-9684-dddab313218a,Axe Signature Dark Temptation Body Deodorant 122ml,مزيل عرق الجسم للرجال أكس سيجنتشر دارك تيمبتيشن 122 مل,AX642ST355KV9NAFAMZ,370.00,AXE,Men Deodorants & Antiperspirants
@@ -3308,7 +3307,7 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 3e3b47c6-4bec-492d-a3d7-c5bc2b35ffe1,Heat-Resistant Pot and Dish Trivet,قاعدة عازلة للحرارة لحمل الحلل والأطباق الساخنة,heat-resis-1-9261,75.00,Generic,Coasters
 3e3c3811-881e-4e1b-9c83-5913ccf806cf,Momento Carrot Oil Protective Tanning SPF 15 250ml,زيت الجزر الواقي للتسمير SPF 15 من مومنتو 250 مل,BR-MO830ST1ZQBTVNAFAMZ,350.00,Generic,Sunscreen
 3e404a64-8e90-4170-8776-4d029da91854,Reef Princess Eau de Parfum 100ml,ريف عطر برنسيس 100 مل,RE976PF1WQE4BNAFAMZ,2240.00,Reef,Fragrance Unisex
-3e41d5f4-3c75-4949-8ecc-31ec5c084be7,Soap and Glory Clean On Me Creamy Shower Gel - 500ml,جل الاستحمام الكريمي كلين أون مي من سوب آند جلوري - ٥٠٠ مل,BR-SO211ST0DVVLFNAFAMZ,980.00,Soap and Glory,Womens Body Wash & Soaps
+3e41d5f4-3c75-4949-8ecc-31ec5c084be7,Soap and Glory Clean On Me Creamy Shower Gel - 500ml,جل الاستحمام الكريمي كلين أون مي من سوب آند جلوري - ٥٠٠ مل,BR-SO211ST0DVVLFNAFAMZ,950.00,Soap and Glory,Womens Body Wash & Soaps
 3e494935-68ba-400a-81ef-c9084050f762,Holder Stainless Steel Drying Kitchen Organizer,منظم مطبخ ستانلس ستيل للتجفيف,B0CMPH8XNV,750.00,Generic,Racks & Holders
 3e4c1973-6d7e-43a8-a006-a35bec03d3b9,Relax & Tone Body Massager – White,جهاز مساج للجسم ريلاكس آند تون – أبيض,RE757SE2X0YDVNAFAMZ,450.00,Generic,Massage & Relaxation
 3e54d0e5-49f0-482c-8998-ef67d7817f1c,"TEVA Decorative Hood 90 Cm Airflow 800M3H - Grey Glass - Touch Control, 4 Speed",شفاط تيفا المزخرف 90 سم Airflow 800M3H - زجاج رمادي - تحكم باللمس، 4 مستويات سرع,90-2TC-850-GREY,15700.00,TEVA,Hoods
@@ -3355,7 +3354,3 @@ Shopzawy Product ID,Name,Name AR,SKU,Catalog Price,Brand,Category
 3f4987ab-6584-4a3d-ba48-40455eef13ce,GUESS AURORA W1288L2 - Original,ساعة جيس أورورا W1288L2 - أوريجينال,W1288L2,12882.00,Generic,Watches Women
 3f4aa3d5-bfdf-48c0-9e11-a4574976c5e2,Original Hugo Boss Men Watch Champion 1513880,ساعة هوجو بوس تشامبيون رجالي 1513880 - أصلية,1513880,5500.00,HUGO BOSS,Watches Men
 3f50f86e-6ba2-49fa-bc81-047f19aee534,"50-Piece Laundry Scent Booster Beads, Long-Lasting Fragrance, Pink Bags",50 قطعة من معطر رائحة الغسيل حبيبات عطرية تدوم طويلًا في أكياس زهرية,Z199101CF73D9B28360C4Z,128.00,Generic,Bathroom Accessories
-3f51f460-8ec8-4ee8-a3ba-ce218889d454,Michael Kors Watch For Women,ساعة مايكل كورس للنساء - أوريجينال,EV489901,5500.00,Generic,Watches Women
-3f559556-4519-421a-934b-6e6b25e0aa99,"Fiber Wig Daily Looks Solve Hair Problems Meeting,Change Your Lock,With It A Bl",باروكة ألياف للمظهر اليومي، تحل مشاكل الشعر، للاجتماعات، وتغير مظهرك، ,WS-B0F1NK53FK,1150.00,Generic,"Hair Extensions, Wigs & Accessories"
-3f578a13-a63d-402d-b52b-de7d5363af98,"Bath & Body Works Gingham Fine Fragrance Mist, Body Lotion& Shower Gel Set",مجموعة باث آند بدي ووركس جينجهام المكونة من ميست معطرولوشن جسم وجل استحماl,BA116ST27XEJ3NAFAMZ,2280.00,Bath and Body Works,Womens Bath & Body
-3f59799f-f40d-40cc-a07f-7eeefc45b5e8,Tommy Hilfiger Men's Quartz 1791968 - original,ساعة تومي هيلفيغر كواتز للرجال 1791968 - أصلية,1791968,3900.00,Tommy Hilfiger,Watches Men
